@@ -5,6 +5,7 @@ const FONT_BOLD = preload("res://assets/fonts/Kanit-SemiBold.ttf")
 const MatrixRain = preload("res://scripts/matrix_rain.gd")
 const GearIcon = preload("res://scripts/gear_icon.gd")
 const Starfield = preload("res://scripts/starfield.gd")
+const GlitchTitle = preload("res://scripts/glitch_title.gd")
 
 const GREEN := Color("39ff88")
 const CYAN := Color("4dd0e1")
@@ -135,9 +136,11 @@ static func header(scene_no: int, title: String, subtitle: String) -> HBoxContai
 		bk.custom_minimum_size = Vector2(0, 40)
 		bk.pressed.connect(func(): game.go_back())
 		hb.add_child(bk)
-	hb.add_child(label(("SCENE %02d //" % scene_no) if scene_no > 0 else "SYS //", 22, PINK, true))
-	var t := label(title, 30, GREEN, true)
-	hb.add_child(t)
+	# "SCENE 01 // THE CONTROLLER" with a looping glitch (RGB split, jitter, torn slices)
+	var gt := GlitchTitle.new()
+	gt.setup(("SCENE %02d //" % scene_no) if scene_no > 0 else "SYS //", PINK, title, GREEN)
+	gt.size_flags_vertical = Control.SIZE_FILL
+	hb.add_child(gt)
 	var s := label(subtitle, 18, DIM)
 	s.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	s.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
@@ -156,12 +159,6 @@ static func header(scene_no: int, title: String, subtitle: String) -> HBoxContai
 		gb.add_child(icon)
 		gb.pressed.connect(func(): game.goto(game.SCENE_SETTINGS))
 		hb.add_child(gb)
-	# glitch flicker on the title
-	var tw := t.create_tween().set_loops()
-	tw.tween_interval(2.6)
-	tw.tween_property(t, "modulate", Color(1, 0.3, 0.8, 0.6), 0.05)
-	tw.tween_property(t, "modulate", Color(0.4, 1, 1, 1), 0.05)
-	tw.tween_property(t, "modulate", Color.WHITE, 0.05)
 	return hb
 
 
