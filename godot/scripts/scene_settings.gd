@@ -16,7 +16,7 @@ const FALLBACK_PROVIDERS := [
 	{"id": "custom", "name": "Custom (OpenAI-compatible)", "base": "http://localhost:8000/v1", "key": "optional"},
 ]
 
-var _tab := "ai"
+var _tab := "general"
 var _content: VBoxContainer
 var _tabs_box: VBoxContainer
 var _providers: Array = []
@@ -65,7 +65,7 @@ func _ready() -> void:
 func _build_tabs() -> void:
 	for c in _tabs_box.get_children():
 		c.queue_free()
-	for t in [["ai", Loc.t("tab_ai")], ["lang", Loc.t("tab_language")], ["general", Loc.t("tab_general")], ["about", Loc.t("tab_about")]]:
+	for t in [["general", Loc.t("tab_general")], ["ai", Loc.t("tab_ai")], ["lang", Loc.t("tab_language")], ["about", Loc.t("tab_about")]]:
 		var b := UI.button(t[1], 18, UI.PINK if _tab == t[0] else UI.CYAN)
 		b.custom_minimum_size = Vector2(0, 52)
 		b.alignment = HORIZONTAL_ALIGNMENT_LEFT
@@ -432,6 +432,7 @@ func _lang_tab() -> void:
 		b.pressed.connect(func():
 			Loc.set_language(c)
 			await Config.save({"language": c})
+			Game.set_meta("settings_tab", "lang")
 			Game.goto(Game.SCENE_SETTINGS))
 		grid.add_child(b)
 
