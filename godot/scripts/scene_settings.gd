@@ -473,10 +473,16 @@ func _general_tab() -> void:
 		var c := UI.check(Loc.t(k[1]), bool(g[key]))
 		c.toggled.connect(func(on): _gset(key, on))
 		_content.add_child(c)
-	var fs := UI.check(Loc.t("opt_fullscreen"), bool(g["fullscreen"]))
+	# Full screen. Desktop: the Electron window (remembered for the next start). Web: the browser Fullscreen API,
+	# which must be requested from the click itself, so Godot asks for it directly (a browser cannot remember it).
+	var fs_now: bool = bool(g["fullscreen"]) if not Bridge.is_web else DisplayServer.window_get_mode() == DisplayServer.WINDOW_MODE_FULLSCREEN
+	var fs := UI.check(Loc.t("opt_fullscreen"), fs_now)
 	fs.toggled.connect(func(on):
 		_gset("fullscreen", on)
-		Bridge.call_api("settings.fullscreen", on))
+		if Bridge.is_web or not Bridge.available:
+			DisplayServer.window_set_mode(DisplayServer.WINDOW_MODE_FULLSCREEN if on else DisplayServer.WINDOW_MODE_WINDOWED)
+		else:
+			Bridge.call_api("settings.fullscreen", {"on": on}))
 	_content.add_child(fs)
 	_content.add_child(UI.spacer(8))
 	var logs := UI.button(Loc.t("open_logs"), 16, UI.YELLOW)
