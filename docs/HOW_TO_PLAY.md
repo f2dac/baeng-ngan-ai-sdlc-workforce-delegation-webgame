@@ -21,6 +21,7 @@ Open **Settings** (the gear at the top right of every page).
 
 <img src="media/screens/15_settings_ai.png" width="49%" alt="Settings: AI provider"> <img src="media/screens/16_settings_language.png" width="49%" alt="Settings: 24 languages">
 <img src="media/screens/17_settings_general.png" width="49%" alt="Settings: general"> <img src="media/screens/18_settings_about.png" width="49%" alt="Settings: about">
+<img src="media/screens/themes/theme_matrix.png" width="32%" alt="Matrix Hacker"> <img src="media/screens/themes/theme_light_universe.png" width="32%" alt="Light Universe"> <img src="media/screens/themes/theme_dark_universe.png" width="32%" alt="Dark Universe">
 
 > No AI? Turn on **Use the built-in question bank** on the Controller page and play offline with 150 Thai questions.
 

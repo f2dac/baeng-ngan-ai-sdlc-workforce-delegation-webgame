@@ -84,6 +84,25 @@ Tạo trình cài đặt từ mã nguồn (xem Phát triển). Hỗ trợ cả A
 
 **[Hướng dẫn từng bước kèm ảnh chụp mọi trang →](docs/HOW_TO_PLAY.md)**
 
+<a id="themes"></a>
+
+## Giao diện
+
+Chọn giao diện trong Cài đặt → Chung. **Light Universe** và **Dark Universe** vẽ bầu trời 3D khoảng 50.000 ngôi sao lấp lánh, có cụm sao và tinh vân, bay về phía bạn; mỗi lần nhấp sẽ mở hố trắng hoặc hố đen bẻ cong các ngôi sao xung quanh.
+
+<table>
+  <tr>
+    <td width="33%" align="center"><img src="docs/media/screens/themes/theme_matrix.png" alt="Matrix Hacker"><br><b>Matrix Hacker</b></td>
+    <td width="33%" align="center"><img src="docs/media/screens/themes/theme_light_universe.png" alt="Light Universe"><br><b>Light Universe</b></td>
+    <td width="33%" align="center"><img src="docs/media/screens/themes/theme_dark_universe.png" alt="Dark Universe"><br><b>Dark Universe</b></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td align="center"><img src="docs/media/screens/themes/theme_light_white_hole.png" alt="Light Universe: white hole"><br><sub>white hole</sub></td>
+    <td align="center"><img src="docs/media/screens/themes/theme_dark_black_hole.png" alt="Dark Universe: black hole"><br><sub>black hole</sub></td>
+  </tr>
+</table>
+
 <a id="features"></a>
 
 ## Tính năng
@@ -94,6 +113,7 @@ Tạo trình cài đặt từ mã nguồn (xem Phát triển). Hỗ trợ cả A
 - Kiểu MBTI (vd. INTJ-A), thẻ TCG độ hiếm U / R / SR / SSR, biểu đồ đội, đáp án
 - Báo cáo PDF, thẻ PNG, chia sẻ, lịch sử có phiên bản
 - 24 ngôn ngữ · AI cục bộ hoặc đám mây (BYOK)
+- **Giao diện:** Matrix Hacker · Light Universe · Dark Universe ([↑](#themes))
 
 Các vị trí bắt buộc được lấp trước, sau đó thuật toán Hungary tìm tổng điểm tốt nhất cho cả đội.
 

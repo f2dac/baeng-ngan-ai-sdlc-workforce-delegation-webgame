@@ -84,6 +84,25 @@ Yükleyiciyi kaynaktan derleyin (Geliştirme'ye bakın). Yerel yapay zekâyla da
 
 **[Her sayfanın ekran görüntüsüyle adım adım rehber →](docs/HOW_TO_PLAY.md)**
 
+<a id="themes"></a>
+
+## Temalar
+
+Görünümü Ayarlar → Genel'den seçin. **Light Universe** ve **Dark Universe**, size doğru akan yaklaşık 50.000 parıldayan yıldız, yıldız kümeleri ve bulutsulardan oluşan 3B bir gökyüzü çizer; her tıklama çevresindeki yıldızları büken bir beyaz ya da kara delik açar.
+
+<table>
+  <tr>
+    <td width="33%" align="center"><img src="docs/media/screens/themes/theme_matrix.png" alt="Matrix Hacker"><br><b>Matrix Hacker</b></td>
+    <td width="33%" align="center"><img src="docs/media/screens/themes/theme_light_universe.png" alt="Light Universe"><br><b>Light Universe</b></td>
+    <td width="33%" align="center"><img src="docs/media/screens/themes/theme_dark_universe.png" alt="Dark Universe"><br><b>Dark Universe</b></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td align="center"><img src="docs/media/screens/themes/theme_light_white_hole.png" alt="Light Universe: white hole"><br><sub>white hole</sub></td>
+    <td align="center"><img src="docs/media/screens/themes/theme_dark_black_hole.png" alt="Dark Universe: black hole"><br><sub>black hole</sub></td>
+  </tr>
+</table>
+
 <a id="features"></a>
 
 ## Özellikler
@@ -94,6 +113,7 @@ Yükleyiciyi kaynaktan derleyin (Geliştirme'ye bakın). Yerel yapay zekâyla da
 - MBTI tipi (örn. INTJ-A), U / R / SR / SSR nadirlikte TCG kartları, ekip grafikleri, cevap anahtarı
 - PDF raporlar, PNG kartlar, paylaşım, revizyonlu geçmiş
 - 24 dil · yerel veya bulut yapay zekâ (BYOK)
+- **Temalar:** Matrix Hacker · Light Universe · Dark Universe ([↑](#themes))
 
 Önce zorunlu pozisyonlar doldurulur, ardından Macar algoritması tüm ekip için en iyi toplamı bulur.
 

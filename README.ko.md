@@ -84,6 +84,25 @@
 
 **[모든 화면 스크린샷이 있는 단계별 가이드 →](docs/HOW_TO_PLAY.md)**
 
+<a id="themes"></a>
+
+## 테마
+
+설정 → 일반에서 모양을 고르세요. **Light Universe**와 **Dark Universe**는 약 5만 개의 별이 반짝이며 성단·성운과 함께 다가오는 3D 별하늘입니다. 클릭할 때마다 주변 별을 휘게 하는 화이트홀 또는 블랙홀이 생깁니다.
+
+<table>
+  <tr>
+    <td width="33%" align="center"><img src="docs/media/screens/themes/theme_matrix.png" alt="Matrix Hacker"><br><b>Matrix Hacker</b></td>
+    <td width="33%" align="center"><img src="docs/media/screens/themes/theme_light_universe.png" alt="Light Universe"><br><b>Light Universe</b></td>
+    <td width="33%" align="center"><img src="docs/media/screens/themes/theme_dark_universe.png" alt="Dark Universe"><br><b>Dark Universe</b></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td align="center"><img src="docs/media/screens/themes/theme_light_white_hole.png" alt="Light Universe: white hole"><br><sub>white hole</sub></td>
+    <td align="center"><img src="docs/media/screens/themes/theme_dark_black_hole.png" alt="Dark Universe: black hole"><br><sub>black hole</sub></td>
+  </tr>
+</table>
+
 <a id="features"></a>
 
 ## 기능
@@ -94,6 +113,7 @@
 - MBTI 유형(예: INTJ-A), 희귀도 U / R / SR / SSR TCG 카드, 팀 차트, 정답 해설
 - PDF 보고서, PNG 카드, 공유, 리비전이 있는 기록
 - 24개 언어 · 로컬 또는 클라우드 AI(BYOK)
+- **테마:** Matrix Hacker · Light Universe · Dark Universe ([↑](#themes))
 
 필수 포지션을 먼저 채운 뒤, 헝가리안 알고리즘으로 팀 전체 합계가 가장 큰 배치를 찾습니다.
 

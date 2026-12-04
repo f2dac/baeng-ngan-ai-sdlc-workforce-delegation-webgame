@@ -84,6 +84,25 @@ Crea el instalador desde el código (ver Desarrollo). También funciona con IA l
 
 **[Guía paso a paso con captura de cada página →](docs/HOW_TO_PLAY.md)**
 
+<a id="themes"></a>
+
+## Temas
+
+Elige el aspecto en Ajustes → General. **Light Universe** y **Dark Universe** muestran un cielo 3D de unas 50 000 estrellas que titilan, con cúmulos y nebulosas, avanzando hacia ti; cada clic abre un agujero blanco o negro que curva las estrellas a su alrededor.
+
+<table>
+  <tr>
+    <td width="33%" align="center"><img src="docs/media/screens/themes/theme_matrix.png" alt="Matrix Hacker"><br><b>Matrix Hacker</b></td>
+    <td width="33%" align="center"><img src="docs/media/screens/themes/theme_light_universe.png" alt="Light Universe"><br><b>Light Universe</b></td>
+    <td width="33%" align="center"><img src="docs/media/screens/themes/theme_dark_universe.png" alt="Dark Universe"><br><b>Dark Universe</b></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td align="center"><img src="docs/media/screens/themes/theme_light_white_hole.png" alt="Light Universe: white hole"><br><sub>white hole</sub></td>
+    <td align="center"><img src="docs/media/screens/themes/theme_dark_black_hole.png" alt="Dark Universe: black hole"><br><sub>black hole</sub></td>
+  </tr>
+</table>
+
 <a id="features"></a>
 
 ## Funciones
@@ -94,6 +113,7 @@ Crea el instalador desde el código (ver Desarrollo). También funciona con IA l
 - Tipo MBTI (p. ej. INTJ-A), cartas TCG con rareza U / R / SR / SSR, gráficos del equipo, solucionario
 - Informes PDF, cartas PNG, compartir, historial con revisiones
 - 24 idiomas · IA local o en la nube (BYOK)
+- **Temas:** Matrix Hacker · Light Universe · Dark Universe ([↑](#themes))
 
 Primero se cubren los puestos obligatorios y luego el algoritmo húngaro busca el mejor total para todo el equipo.
 

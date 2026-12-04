@@ -84,6 +84,25 @@ Bina pemasang daripada kod sumber (lihat Pembangunan). Menyokong AI tempatan: LM
 
 **[Panduan langkah demi langkah dengan tangkapan skrin setiap halaman →](docs/HOW_TO_PLAY.md)**
 
+<a id="themes"></a>
+
+## Tema
+
+Pilih rupa di Tetapan → Umum. **Light Universe** dan **Dark Universe** memaparkan langit 3D dengan kira-kira 50,000 bintang berkelip, gugusan dan nebula yang meluru ke arah anda; setiap klik membuka lubang putih atau lubang hitam yang membengkokkan bintang di sekelilingnya.
+
+<table>
+  <tr>
+    <td width="33%" align="center"><img src="docs/media/screens/themes/theme_matrix.png" alt="Matrix Hacker"><br><b>Matrix Hacker</b></td>
+    <td width="33%" align="center"><img src="docs/media/screens/themes/theme_light_universe.png" alt="Light Universe"><br><b>Light Universe</b></td>
+    <td width="33%" align="center"><img src="docs/media/screens/themes/theme_dark_universe.png" alt="Dark Universe"><br><b>Dark Universe</b></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td align="center"><img src="docs/media/screens/themes/theme_light_white_hole.png" alt="Light Universe: white hole"><br><sub>white hole</sub></td>
+    <td align="center"><img src="docs/media/screens/themes/theme_dark_black_hole.png" alt="Dark Universe: black hole"><br><sub>black hole</sub></td>
+  </tr>
+</table>
+
 <a id="features"></a>
 
 ## Ciri
@@ -94,6 +113,7 @@ Bina pemasang daripada kod sumber (lihat Pembangunan). Menyokong AI tempatan: LM
 - Jenis MBTI (cth. INTJ-A), kad TCG kejarangan U / R / SR / SSR, carta pasukan, kunci jawapan
 - Laporan PDF, kad PNG, perkongsian, sejarah dengan semakan
 - 24 bahasa · AI tempatan atau awan (BYOK)
+- **Tema:** Matrix Hacker · Light Universe · Dark Universe ([↑](#themes))
 
 Jawatan wajib diisi dahulu, kemudian algoritma Hungary mencari jumlah terbaik untuk seluruh pasukan.
 

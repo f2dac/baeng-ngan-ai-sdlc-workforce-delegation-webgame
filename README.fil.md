@@ -84,6 +84,25 @@ Gumawa ng installer mula sa source (tingnan ang Pag-develop). Gumagana rin sa lo
 
 **[Step-by-step na gabay na may screenshot ng bawat pahina →](docs/HOW_TO_PLAY.md)**
 
+<a id="themes"></a>
+
+## Mga tema
+
+Pumili ng hitsura sa Settings → General. Ang **Light Universe** at **Dark Universe** ay 3D na kalangitan na may humigit-kumulang 50,000 kumikislap na bituin, mga kumpol at nebula na lumilipad papunta sa iyo; bawat click ay nagbubukas ng white hole o black hole na bumabaluktot sa mga bituin.
+
+<table>
+  <tr>
+    <td width="33%" align="center"><img src="docs/media/screens/themes/theme_matrix.png" alt="Matrix Hacker"><br><b>Matrix Hacker</b></td>
+    <td width="33%" align="center"><img src="docs/media/screens/themes/theme_light_universe.png" alt="Light Universe"><br><b>Light Universe</b></td>
+    <td width="33%" align="center"><img src="docs/media/screens/themes/theme_dark_universe.png" alt="Dark Universe"><br><b>Dark Universe</b></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td align="center"><img src="docs/media/screens/themes/theme_light_white_hole.png" alt="Light Universe: white hole"><br><sub>white hole</sub></td>
+    <td align="center"><img src="docs/media/screens/themes/theme_dark_black_hole.png" alt="Dark Universe: black hole"><br><sub>black hole</sub></td>
+  </tr>
+</table>
+
 <a id="features"></a>
 
 ## Mga feature
@@ -94,6 +113,7 @@ Gumawa ng installer mula sa source (tingnan ang Pag-develop). Gumagana rin sa lo
 - MBTI type (hal. INTJ-A), TCG card na may rarity U / R / SR / SSR, team chart, answer key
 - PDF report, PNG card, pagbabahagi, history na may revision
 - 24 na wika · local o cloud AI (BYOK)
+- **Mga tema:** Matrix Hacker · Light Universe · Dark Universe ([↑](#themes))
 
 Unang pinupunan ang mga kailangang posisyon, saka hinahanap ng Hungarian algorithm ang pinakamataas na kabuuan ng team.
 

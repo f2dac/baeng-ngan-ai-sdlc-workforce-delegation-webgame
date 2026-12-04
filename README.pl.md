@@ -84,6 +84,25 @@ Zbuduj instalator ze źródeł (zob. Rozwój). Działa też z lokalnym AI: LM St
 
 **[Przewodnik krok po kroku ze zrzutem każdej strony →](docs/HOW_TO_PLAY.md)**
 
+<a id="themes"></a>
+
+## Motywy
+
+Wybierz wygląd w Ustawienia → Ogólne. **Light Universe** i **Dark Universe** to trójwymiarowe niebo z około 50 000 migoczących gwiazd, gromadami i mgławicami lecącymi w twoją stronę; każde kliknięcie otwiera białą lub czarną dziurę, która zagina gwiazdy wokół.
+
+<table>
+  <tr>
+    <td width="33%" align="center"><img src="docs/media/screens/themes/theme_matrix.png" alt="Matrix Hacker"><br><b>Matrix Hacker</b></td>
+    <td width="33%" align="center"><img src="docs/media/screens/themes/theme_light_universe.png" alt="Light Universe"><br><b>Light Universe</b></td>
+    <td width="33%" align="center"><img src="docs/media/screens/themes/theme_dark_universe.png" alt="Dark Universe"><br><b>Dark Universe</b></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td align="center"><img src="docs/media/screens/themes/theme_light_white_hole.png" alt="Light Universe: white hole"><br><sub>white hole</sub></td>
+    <td align="center"><img src="docs/media/screens/themes/theme_dark_black_hole.png" alt="Dark Universe: black hole"><br><sub>black hole</sub></td>
+  </tr>
+</table>
+
 <a id="features"></a>
 
 ## Funkcje
@@ -94,6 +113,7 @@ Zbuduj instalator ze źródeł (zob. Rozwój). Działa też z lokalnym AI: LM St
 - Typ MBTI (np. INTJ-A), karty TCG o rzadkości U / R / SR / SSR, wykresy zespołu, klucz odpowiedzi
 - Raporty PDF, karty PNG, udostępnianie, historia z wersjami
 - 24 języki · lokalne lub chmurowe AI (BYOK)
+- **Motywy:** Matrix Hacker · Light Universe · Dark Universe ([↑](#themes))
 
 Najpierw obsadzane są wymagane stanowiska, potem algorytm węgierski szuka najlepszej sumy dla całego zespołu.
 

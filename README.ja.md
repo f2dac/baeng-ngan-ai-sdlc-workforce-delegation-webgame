@@ -84,6 +84,25 @@
 
 **[全画面のスクリーンショット付きステップガイド →](docs/HOW_TO_PLAY.md)**
 
+<a id="themes"></a>
+
+## テーマ
+
+設定 → 一般 で見た目を選べます。**Light Universe** と **Dark Universe** は、約 5 万個の星がきらめき、星団や星雲とともに手前へ流れる 3D 星空です。クリックするたびにホワイトホールまたはブラックホールが現れ、周りの星を曲げます。
+
+<table>
+  <tr>
+    <td width="33%" align="center"><img src="docs/media/screens/themes/theme_matrix.png" alt="Matrix Hacker"><br><b>Matrix Hacker</b></td>
+    <td width="33%" align="center"><img src="docs/media/screens/themes/theme_light_universe.png" alt="Light Universe"><br><b>Light Universe</b></td>
+    <td width="33%" align="center"><img src="docs/media/screens/themes/theme_dark_universe.png" alt="Dark Universe"><br><b>Dark Universe</b></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td align="center"><img src="docs/media/screens/themes/theme_light_white_hole.png" alt="Light Universe: white hole"><br><sub>white hole</sub></td>
+    <td align="center"><img src="docs/media/screens/themes/theme_dark_black_hole.png" alt="Dark Universe: black hole"><br><sub>black hole</sub></td>
+  </tr>
+</table>
+
 <a id="features"></a>
 
 ## 機能
@@ -94,6 +113,7 @@
 - MBTI タイプ（例 INTJ-A）、レアリティ U / R / SR / SSR の TCG カード、チームグラフ、回答解説
 - PDF レポート、PNG カード、共有、リビジョン付き履歴
 - 24 言語 · ローカルまたはクラウドの AI（BYOK）
+- **テーマ:** Matrix Hacker · Light Universe · Dark Universe ([↑](#themes))
 
 必須ポジションを先に埋め、ハンガリアン法でチーム全体の合計が最大になる配置を求めます。
 
