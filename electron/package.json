@@ -1,0 +1,66 @@
+{
+  "name": "baengngan",
+  "productName": "Baeng Ngan",
+  "version": "3.16.0",
+  "description": "แบ่งงาน — matches up to 15 interns to positions in an AI-coding-agent Full-SDLC team for any project (Godot 4.7 + Electron).",
+  "main": "main.js",
+  "author": "Baeng Ngan team",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "check": "node scripts/check-export.js",
+    "start": "npm run check && electron .",
+    "dist": "npm run check && electron-builder --win nsis",
+    "dist:portable": "npm run check && electron-builder --win portable"
+  },
+  "devDependencies": {
+    "electron": "45.5.0",
+    "electron-builder": "26.18.0"
+  },
+  "build": {
+    "appId": "app.baengngan.game",
+    "productName": "Baeng Ngan",
+    "copyright": "Original game. Kanit font © Cadson Demak (OFL 1.1).",
+    "directories": {
+      "output": "dist",
+      "buildResources": "build"
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "missing.html",
+      "lib/**/*",
+      "game/**/*",
+      "package.json"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "build/icon.png"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "แบ่งงาน Baeng Ngan",
+      "artifactName": "BaengNgan-Setup-${version}.exe"
+    },
+    "portable": {
+      "artifactName": "BaengNgan-Portable-${version}.exe"
+    }
+  },
+  "dependencies": {
+    "jsonrepair": "^3.15.0",
+    "jszip": "^3.10.2",
+    "mammoth": "^1.13.0",
+    "unpdf": "^2.2.3"
+  }
+}

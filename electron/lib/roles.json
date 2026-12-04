@@ -1,0 +1,285 @@
+{
+ "ROLE_ORDER": [
+  "BA",
+  "FS",
+  "PM",
+  "AR",
+  "QA",
+  "DS",
+  "UX",
+  "AI",
+  "KM"
+ ],
+ "ROLES": {
+  "BA": {
+   "en": "Business / System Analyst (BA · SA · BSA)",
+   "short": "BA/SA",
+   "desc_en": "Turns business goals and user problems into epics, user stories and acceptance criteria clear enough for people and AI agents to build from; does gap analysis and bridges business and system (BSA = both BA and SA).",
+   "refs": [
+    "R15",
+    "R3",
+    "R2",
+    "R10"
+   ]
+  },
+  "FS": {
+   "en": "Fullstack Developer",
+   "short": "Fullstack",
+   "desc_en": "Builds features end to end (UI, API, database, desktop/mobile shell) together with AI coding agents, owning data correctness, auth and performance.",
+   "refs": [
+    "R11",
+    "R27",
+    "R12"
+   ]
+  },
+  "PM": {
+   "en": "Project Manager / Scrum Lead",
+   "short": "PM",
+   "desc_en": "Plans the project, runs sprints and syncs, removes blockers, tracks risks and makes sure AI amplifies the team's strengths rather than its problems.",
+   "refs": [
+    "R16",
+    "R28",
+    "R7",
+    "R8",
+    "R2"
+   ]
+  },
+  "AR": {
+   "en": "Solution Architect & Agent Orchestrator",
+   "short": "Architect",
+   "desc_en": "Designs the system context, architecture, interfaces and the workflow where people and several agents work without colliding; records decisions as ADRs.",
+   "refs": [
+    "R1",
+    "R17",
+    "R4",
+    "R10",
+    "R13"
+   ]
+  },
+  "QA": {
+   "en": "QA Automation Tester (Playwright)",
+   "short": "QA Automation",
+   "desc_en": "Proves that what people and agents built really works, with a test strategy, test cases and automated tests (e.g. Playwright), including evaluation of AI output.",
+   "refs": [
+    "R18",
+    "R19",
+    "R5",
+    "R6"
+   ]
+  },
+  "DS": {
+   "en": "DevSecOps Engineer (Purple Team)",
+   "short": "DevSecOps",
+   "desc_en": "Combines DevOps and security: CI/CD, cloud, monitoring and cost, working as a purple team (attack and defend) on both the code and the AI agents.",
+   "refs": [
+    "R20",
+    "R21",
+    "R22",
+    "R23",
+    "R24",
+    "R7"
+   ]
+  },
+  "UX": {
+   "en": "UI/UX Designer & Prototyper",
+   "short": "UI/UX",
+   "desc_en": "Understands users, designs user flows, wireframes and prototypes, and makes AI features trustworthy and controllable for users.",
+   "refs": [
+    "R9",
+    "R14"
+   ]
+  },
+  "AI": {
+   "en": "AI Pipeline Engineer (Generation · Character Consistency)",
+   "short": "AI Pipeline",
+   "desc_en": "Designs the AI/LLM pipeline of the product: prompts, models, context/RAG, generation quality and evaluation.",
+   "refs": [
+    "R25",
+    "R11",
+    "R13",
+    "R12"
+   ]
+  },
+  "KM": {
+   "en": "Knowledge & Documentation Engineer",
+   "short": "Knowledge/Docs",
+   "desc_en": "Organises the team's knowledge into a knowledge base; writes ADRs, onboarding guide and handbook so knowledge does not live in one head; maintains the context files AI agents read.",
+   "refs": [
+    "R26",
+    "R17",
+    "R27",
+    "R3"
+   ]
+  }
+ },
+ "REFS": {
+  "R1": {
+   "title": "Agentic AI in the Software Development Lifecycle: Architecture, Empirical Evidence, and the Reshaping of Software Engineering",
+   "who": "Happy Bhati",
+   "year": "2026 (arXiv preprint)",
+   "url": "https://arxiv.org/abs/2604.26275"
+  },
+  "R2": {
+   "title": "Human-AI Collaboration and the Transformation of Software Engineering Work",
+   "who": "Mamdouh Alenezi",
+   "year": "2026 (arXiv)",
+   "url": "https://arxiv.org/html/2606.03394v1"
+  },
+  "R3": {
+   "title": "SDAD: Spec-Driven Agentic Development for the AI-Native SDLC",
+   "who": "Vu Hung Nguyen, Thanh Nguyen",
+   "year": "2026 (technical report)",
+   "url": "https://arxiv.org/pdf/2608.20341"
+  },
+  "R4": {
+   "title": "From Determinism to Delegation: AI-Native Software Engineering and the Evolution of the Agentic Engineer",
+   "who": "Mamdouh Alenezi",
+   "year": "2026 (arXiv position paper)",
+   "url": "https://arxiv.org/html/2606.28791"
+  },
+  "R5": {
+   "title": "Skills for the future software profession: beyond agentic AI!",
+   "who": "Sungmin Kang, Baishakhi Ray, Abhik Roychoudhury",
+   "year": "2026 (arXiv)",
+   "url": "https://arxiv.org/html/2606.21894v1"
+  },
+  "R6": {
+   "title": "Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity",
+   "who": "Joel Becker, Nate Rush, Elizabeth Barnes, David Rein (METR)",
+   "year": "2025 (arXiv)",
+   "url": "https://arxiv.org/abs/2507.09089"
+  },
+  "R7": {
+   "title": "DORA 2025 State of AI-assisted Software Development Report",
+   "who": "DORA, Google (Derek DeBellis, Nathen Harvey, et al.)",
+   "year": "2025",
+   "url": "https://research.google/pubs/dora-2025-state-of-ai-assisted-software-development-report/"
+  },
+  "R8": {
+   "title": "Team Familiarity, Role Experience, and Performance: Evidence from Indian Software Services",
+   "who": "Robert S. Huckman, Bradley R. Staats, David M. Upton",
+   "year": "Management Science, 2009 (HBS summary)",
+   "url": "https://hbswk.hbs.edu/item/team-familiarity-role-experience-and-performanceevidence-from-indian-software-services"
+  },
+  "R9": {
+   "title": "ChatDev: Communicative Agents for Software Development",
+   "who": "Chen Qian, Wei Liu, Hongzhang Liu, et al.",
+   "year": "2023–2024 (arXiv / ACL 2024)",
+   "url": "https://arxiv.org/abs/2307.07924"
+  },
+  "R10": {
+   "title": "MetaGPT: Meta Programming for A Multi-Agent Collaborative Framework",
+   "who": "Sirui Hong, Mingchen Zhuge, Jiaqi Chen, et al.",
+   "year": "2023 (arXiv / ICLR 2024)",
+   "url": "https://arxiv.org/abs/2308.00352"
+  },
+  "R11": {
+   "title": "SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering",
+   "who": "John Yang, Carlos E. Jimenez, Alexander Wettig, et al.",
+   "year": "2024 (arXiv / NeurIPS 2024)",
+   "url": "https://arxiv.org/abs/2405.15793"
+  },
+  "R12": {
+   "title": "LLM-Based Multi-Agent Systems for Software Engineering: Literature Review, Vision and the Road Ahead",
+   "who": "Junda He, Christoph Treude, David Lo",
+   "year": "2024–2025 (arXiv, v4 2025)",
+   "url": "https://arxiv.org/abs/2404.04834"
+  },
+  "R13": {
+   "title": "Building effective agents",
+   "who": "Anthropic (Erik Schluntz, Barry Zhang)",
+   "year": "Dec 2024",
+   "url": "https://www.anthropic.com/engineering/building-effective-agents"
+  },
+  "R14": {
+   "title": "2025 Stack Overflow Developer Survey — AI section",
+   "who": "Stack Overflow",
+   "year": "2025",
+   "url": "https://survey.stackoverflow.co/2025/ai"
+  },
+  "R15": {
+   "title": "A Guide to the Business Analysis Body of Knowledge (BABOK Guide) v3",
+   "who": "International Institute of Business Analysis (IIBA)",
+   "year": "2015 (global standard)",
+   "url": "https://www.iiba.org/career-resources/a-business-analysis-professionals-foundation-for-success/babok/"
+  },
+  "R16": {
+   "title": "The Scrum Guide",
+   "who": "Ken Schwaber, Jeff Sutherland",
+   "year": "2020",
+   "url": "https://scrumguides.org/scrum-guide.html"
+  },
+  "R17": {
+   "title": "Documenting Architecture Decisions",
+   "who": "Michael Nygard (Cognitect)",
+   "year": "2011",
+   "url": "https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions"
+  },
+  "R18": {
+   "title": "The Practical Test Pyramid",
+   "who": "Ham Vocke (martinfowler.com)",
+   "year": "2018",
+   "url": "https://martinfowler.com/articles/practical-test-pyramid.html"
+  },
+  "R19": {
+   "title": "Playwright — Best Practices",
+   "who": "Microsoft Playwright team",
+   "year": "living docs (2026)",
+   "url": "https://playwright.dev/docs/best-practices"
+  },
+  "R20": {
+   "title": "NIST SP 800-218: Secure Software Development Framework (SSDF) v1.1",
+   "who": "Murugiah Souppaya, Karen Scarfone, Donna Dodson (NIST)",
+   "year": "2022",
+   "url": "https://csrc.nist.gov/pubs/sp/800/218/final"
+  },
+  "R21": {
+   "title": "OWASP Top 10 for LLM Applications & Gen AI (2025)",
+   "who": "OWASP Gen AI Security Project",
+   "year": "2025",
+   "url": "https://genai.owasp.org/llm-top-10/"
+  },
+  "R22": {
+   "title": "MITRE ATT&CK",
+   "who": "The MITRE Corporation",
+   "year": "living knowledge base",
+   "url": "https://attack.mitre.org/"
+  },
+  "R23": {
+   "title": "NIST SP 800-63B: Digital Identity Guidelines — Authentication and Lifecycle Management",
+   "who": "NIST",
+   "year": "Rev. 4 (2025)",
+   "url": "https://pages.nist.gov/800-63-4/sp800-63b.html"
+  },
+  "R24": {
+   "title": "OWASP Multifactor Authentication Cheat Sheet",
+   "who": "OWASP Cheat Sheet Series",
+   "year": "living docs",
+   "url": "https://cheatsheetseries.owasp.org/cheatsheets/Multifactor_Authentication_Cheat_Sheet.html"
+  },
+  "R25": {
+   "title": "StoryDiffusion: Consistent Self-Attention for Long-Range Image and Video Generation",
+   "who": "Yupeng Zhou, Daquan Zhou, Ming-Ming Cheng, Jiashi Feng, Qibin Hou",
+   "year": "2024 (arXiv / NeurIPS 2024)",
+   "url": "https://arxiv.org/abs/2405.01434"
+  },
+  "R26": {
+   "title": "Diátaxis — a systematic approach to technical documentation",
+   "who": "Daniele Procida",
+   "year": "living framework",
+   "url": "https://diataxis.fr/"
+  },
+  "R27": {
+   "title": "Best practices for Claude Code",
+   "who": "Anthropic",
+   "year": "living docs (2026)",
+   "url": "https://code.claude.com/docs/en/best-practices"
+  },
+  "R28": {
+   "title": "Team Topologies — Key Concepts",
+   "who": "Matthew Skelton, Manuel Pais",
+   "year": "2019 / living site",
+   "url": "https://teamtopologies.com/key-concepts"
+  }
+ }
+}

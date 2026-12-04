@@ -1,0 +1,19 @@
+{
+  "name": "baengngan-web",
+  "version": "1.0.0",
+  "description": "Baeng Ngan web build on Cloudflare Workers (Godot WebAssembly + browser back end, BYOK AI)",
+  "scripts": {
+    "build": "node build.mjs",
+    "dev": "node build.mjs && wrangler dev",
+    "deploy": "node build.mjs && wrangler deploy"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "type": "commonjs",
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "wrangler": "^4.170.0"
+  },
+  "private": true
+}

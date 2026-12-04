@@ -1,0 +1,43 @@
+; Engine configuration file.
+; Godot 4.7 (latest stable as of Dec 2026). Opens in any Godot 4.5+ editor.
+
+config_version=5
+
+[application]
+
+config/name="แบ่งงาน · Baeng Ngan — Intern Role Matcher"
+config/description="Hacker-style manga click adventure that assigns interns to Full-SDLC + AI coding agent team roles."
+config/version="3.16.0"
+run/main_scene="res://scenes/scene01_setup.tscn"
+config/features=PackedStringArray("4.7", "GL Compatibility")
+config/icon="res://icon.svg"
+boot_splash/bg_color=Color(0.0156863, 0.0352941, 0.0235294, 1)
+
+[autoload]
+
+Bridge="*res://scripts/bridge.gd"
+Loc="*res://scripts/loc.gd"
+Config="*res://scripts/config.gd"
+Game="*res://scripts/game.gd"
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+
+[gui]
+
+theme/custom_font="res://assets/fonts/Kanit-Regular.ttf"
+theme/default_font_antialiasing=1
+
+[internationalization]
+
+locale/include_text_server_data=true
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+environment/defaults/default_clear_color=Color(0.0156863, 0.0352941, 0.0235294, 1)

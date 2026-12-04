@@ -1,0 +1,25 @@
+# dependencies
+node_modules/
+
+# build outputs (re-create them with the commands in README.md)
+electron/dist*/
+electron/game/
+web-deploy/public/
+web-deploy/.wrangler/
+web-deploy/.dev.vars*
+*.exe
+*.blockmap
+
+# Godot cache
+godot/.godot/
+godot/*.translation
+*.import.tmp
+
+# editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+.env
+.env.*

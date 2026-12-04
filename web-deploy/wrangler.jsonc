@@ -1,0 +1,24 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "baeng-ngan",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": true
+  },
+  "workers_dev": true,
+  "observability": { "enabled": true },
+  "durable_objects": {
+    "bindings": [{ "name": "QUOTA", "class_name": "Quota" }]
+  },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Quota"] }],
+  // AI is BYOK (each visitor brings their own key). The relay only forwards to these hosts, with per-visitor limits.
+  "vars": {
+    "RELAY_HOSTS": "api.llmgateway.io",
+    "LIMIT_IP_PER_MINUTE": "30",
+    "LIMIT_IP_PER_DAY": "600",
+    "LIMIT_SITE_PER_DAY": "90000"
+  }
+}
