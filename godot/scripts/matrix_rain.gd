@@ -30,6 +30,10 @@ func _init_cols() -> void:
 
 
 func _process(delta: float) -> void:
+	# follows Settings > General > Matrix rain live (no page reload needed)
+	visible = bool(Config.g("matrixRain", true))
+	if not visible:
+		return
 	for c in _cols:
 		c["y"] += c["speed"] * delta
 		if c["y"] - c["len"] * FSIZE > size.y:
