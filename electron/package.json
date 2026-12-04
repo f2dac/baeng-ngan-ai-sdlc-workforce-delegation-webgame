@@ -1,7 +1,7 @@
 {
   "name": "baengngan",
   "productName": "Baeng Ngan",
-  "version": "3.17.2",
+  "version": "3.17.3",
   "description": "แบ่งงาน — matches up to 15 interns to positions in an AI-coding-agent Full-SDLC team for any project (Godot 4.7 + Electron).",
   "main": "main.js",
   "author": "Baeng Ngan team",

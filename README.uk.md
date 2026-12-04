@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/f2dac/baeng-ngan-ai-sdlc-workforce-delegation-webgame/commits/main"><img src="https://img.shields.io/badge/version-3.17.2-39ff88" alt="version 3.17.2"></a>
+  <a href="https://github.com/f2dac/baeng-ngan-ai-sdlc-workforce-delegation-webgame/commits/main"><img src="https://img.shields.io/badge/version-3.17.3-39ff88" alt="version 3.17.3"></a>
   <a href="https://baeng-ngan.solfwareteam.workers.dev"><img src="https://img.shields.io/badge/play-in%20the%20browser-0ab887?logo=cloudflare&logoColor=white" alt="play in the browser"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-4dd0e1" alt="license MIT"></a>
   <img src="https://img.shields.io/badge/languages-24-ff3ea5?logo=googletranslate&logoColor=white" alt="languages 24">

@@ -179,12 +179,10 @@ static func decorate(root: Control) -> void:
 		sky.light = theme == "light_universe"
 		root.add_child(sky)
 		return
-	if Config.g("matrixRain", true):
-		var rain := MatrixRain.new()
-		root.add_child(rain)
-		rain.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
-	if not Config.g("crt", true):
-		return
+	# rain and CRT are always added and follow their settings live (toggling them in Settings applies at once)
+	var rain := MatrixRain.new()
+	root.add_child(rain)
+	rain.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	var layer := CanvasLayer.new()
 	layer.layer = 10
 	root.add_child(layer)
@@ -197,6 +195,14 @@ static func decorate(root: Control) -> void:
 	mat.shader = sh
 	crt.material = mat
 	layer.add_child(crt)
+	layer.visible = bool(Config.g("crt", true))
+	var sync := func():
+		if is_instance_valid(layer):
+			layer.visible = bool(Config.g("crt", true))
+	Config.saved.connect(sync)
+	layer.tree_exiting.connect(func():
+		if Config.saved.is_connected(sync):
+			Config.saved.disconnect(sync))
 
 
 # Full-screen margin + vbox, returns the vbox.
