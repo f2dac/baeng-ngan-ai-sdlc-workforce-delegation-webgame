@@ -311,5 +311,8 @@
  "theme_matrix": "Matrix Hacker",
  "theme_light": "Light Universe",
  "theme_dark": "Dark Universe",
- "theme_hint": "Universum-Designs: ein 3D-Sternenfeld mit 50.000 funkelnden Sternen und Sterngruppen. Klicke irgendwo für ein Weißes Loch (Light) oder ein Schwarzes Loch (Dark)."
+ "theme_hint": "Universum-Designs: ein 3D-Sternenfeld mit 50.000 funkelnden Sternen und Sterngruppen. Klicke irgendwo für ein Weißes Loch (Light) oder ein Schwarzes Loch (Dark).",
+ "about_stack": "Erstellt mit",
+ "about_licenses": "Open-Source-Lizenzen",
+ "about_data": "Datenordner: %s"
 }

@@ -311,5 +311,8 @@
  "theme_matrix": "Matrix Hacker",
  "theme_light": "Light Universe",
  "theme_dark": "Dark Universe",
- "theme_hint": "우주 테마: 반짝이는 별 5만 개와 성단이 있는 3D 별하늘. 아무 곳이나 클릭하면 화이트홀(Light) 또는 블랙홀(Dark)이 생깁니다."
+ "theme_hint": "우주 테마: 반짝이는 별 5만 개와 성단이 있는 3D 별하늘. 아무 곳이나 클릭하면 화이트홀(Light) 또는 블랙홀(Dark)이 생깁니다.",
+ "about_stack": "사용 기술",
+ "about_licenses": "오픈 소스 라이선스",
+ "about_data": "데이터 폴더: %s"
 }

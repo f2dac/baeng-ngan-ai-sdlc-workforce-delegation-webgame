@@ -311,5 +311,8 @@
  "theme_matrix": "Matrix Hacker",
  "theme_light": "Light Universe",
  "theme_dark": "Dark Universe",
- "theme_hint": "Temi universo: un campo 3D di 50.000 stelle che brillano in ammassi. Clicca ovunque per un buco bianco (Light) o un buco nero (Dark)."
+ "theme_hint": "Temi universo: un campo 3D di 50.000 stelle che brillano in ammassi. Clicca ovunque per un buco bianco (Light) o un buco nero (Dark).",
+ "about_stack": "Realizzato con",
+ "about_licenses": "Licenze open source",
+ "about_data": "Cartella dati: %s"
 }

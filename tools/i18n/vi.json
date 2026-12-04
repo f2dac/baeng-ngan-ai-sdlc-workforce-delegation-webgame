@@ -311,5 +311,8 @@
  "theme_matrix": "Matrix Hacker",
  "theme_light": "Light Universe",
  "theme_dark": "Dark Universe",
- "theme_hint": "Giao diện vũ trụ: bầu trời 3D với 50.000 ngôi sao lấp lánh và các cụm sao. Nhấp bất kỳ đâu để mở hố trắng (Light) hoặc hố đen (Dark)."
+ "theme_hint": "Giao diện vũ trụ: bầu trời 3D với 50.000 ngôi sao lấp lánh và các cụm sao. Nhấp bất kỳ đâu để mở hố trắng (Light) hoặc hố đen (Dark).",
+ "about_stack": "Xây dựng bằng",
+ "about_licenses": "Giấy phép mã nguồn mở",
+ "about_data": "Thư mục dữ liệu: %s"
 }
