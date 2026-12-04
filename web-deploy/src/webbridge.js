@@ -237,7 +237,8 @@ const handlers = {
   "app.info": () => ({ version: VERSION, web: true }),
   "settings.get": () => publicSettings(rawSettings()),
   "settings.set": (s) => publicSettings(applyFromPage(s)),
-  "settings.fullscreen": (on) => { try { on ? document.documentElement.requestFullscreen() : document.exitFullscreen(); } catch {} return !!on; },
+  // full screen on the web is requested by the game itself from the click (see scene_settings.gd)
+  "settings.fullscreen": (a) => !!(a && typeof a === "object" ? a.on : a),
   "providers.list": () => providerList(),
   "providers.connect": (a) => connect(a),
   "providers.disconnect": ({ id }) => publicSettings(applyFromPage({ providers: { [id]: { connected: false, models: [], clearKey: true } } })),

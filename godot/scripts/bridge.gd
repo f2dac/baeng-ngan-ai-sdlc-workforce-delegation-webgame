@@ -9,6 +9,7 @@ signal files_dropped(paths: Array)
 signal drag_hover(on: bool)
 
 var available := false
+var is_web := false   # browser build (no Electron): fullscreen goes through the browser Fullscreen API
 var _next := 1
 var _results := {}
 var _window: JavaScriptObject
@@ -33,6 +34,7 @@ func _ready() -> void:
 	_window.bgDrop = _cb_drop
 	_window.bgDragHover = _cb_hover
 	available = bool(JavaScriptBridge.eval("!!(window.baengngan && window.bgBridge)", true))
+	is_web = bool(JavaScriptBridge.eval("!!(window.baengngan && window.baengngan.web)", true))
 
 
 func call_api(method: String, args = {}) -> Dictionary:

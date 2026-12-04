@@ -59,7 +59,7 @@ const API = {
   "app.info": () => ({ version: app.getVersion(), electron: process.versions.electron, userData: app.getPath("userData") }),
   "settings.get": () => store.publicSettings(store.loadSettings()),
   "settings.set": (s) => store.publicSettings(store.applyFromPage(store.loadSettings(), s)),
-  "settings.fullscreen": (on) => { if (mainWin) mainWin.setFullScreen(!!on); return !!on; },
+  "settings.fullscreen": (a) => { const on = a && typeof a === "object" ? !!a.on : !!a; if (mainWin) mainWin.setFullScreen(on); return on; },
   "providers.list": () => [...Object.entries(providers.PROVIDERS).map(([id, p]) => ({ id, ...p })),
     ...(store.loadSettings().customProviders || []).map((c) => ({ id: c.id, name: c.name, kind: c.kind, base: c.base, key: "optional", custom: true }))],
   // Connect = save URL/key, test it by fetching the live model list, remember the result.
