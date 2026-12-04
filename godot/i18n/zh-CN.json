@@ -311,5 +311,8 @@
  "theme_matrix": "Matrix Hacker",
  "theme_light": "Light Universe",
  "theme_dark": "Dark Universe",
- "theme_hint": "宇宙主题：5 万颗闪烁星星与星团组成的 3D 星空。点击任意处出现白洞（Light）或黑洞（Dark）。"
+ "theme_hint": "宇宙主题：5 万颗闪烁星星与星团组成的 3D 星空。点击任意处出现白洞（Light）或黑洞（Dark）。",
+ "about_stack": "技术栈",
+ "about_licenses": "开源许可证",
+ "about_data": "数据文件夹：%s"
 }

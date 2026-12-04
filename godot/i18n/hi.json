@@ -311,5 +311,8 @@
  "theme_matrix": "Matrix Hacker",
  "theme_light": "Light Universe",
  "theme_dark": "Dark Universe",
- "theme_hint": "ब्रह्मांड थीम: 50,000 टिमटिमाते तारों और तारा समूहों वाला 3D आकाश। व्हाइट होल (Light) या ब्लैक होल (Dark) के लिए कहीं भी क्लिक करें।"
+ "theme_hint": "ब्रह्मांड थीम: 50,000 टिमटिमाते तारों और तारा समूहों वाला 3D आकाश। व्हाइट होल (Light) या ब्लैक होल (Dark) के लिए कहीं भी क्लिक करें।",
+ "about_stack": "इससे बना",
+ "about_licenses": "ओपन-सोर्स लाइसेंस",
+ "about_data": "डेटा फ़ोल्डर: %s"
 }

@@ -311,5 +311,8 @@
  "theme_matrix": "Matrix Hacker",
  "theme_light": "Light Universe",
  "theme_dark": "Dark Universe",
- "theme_hint": "Tema alam semesta: langit 3D dengan 50,000 bintang berkelip dan gugusan bintang. Klik di mana-mana untuk lubang putih (Light) atau lubang hitam (Dark)."
+ "theme_hint": "Tema alam semesta: langit 3D dengan 50,000 bintang berkelip dan gugusan bintang. Klik di mana-mana untuk lubang putih (Light) atau lubang hitam (Dark).",
+ "about_stack": "Dibina dengan",
+ "about_licenses": "Lesen sumber terbuka",
+ "about_data": "Folder data: %s"
 }

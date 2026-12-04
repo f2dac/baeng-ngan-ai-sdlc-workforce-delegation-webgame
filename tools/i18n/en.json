@@ -311,5 +311,8 @@
  "theme_matrix": "Matrix Hacker",
  "theme_light": "Light Universe",
  "theme_dark": "Dark Universe",
- "theme_hint": "Universe themes: a 3D starfield with 50,000 twinkling stars and star groups. Click anywhere for a white hole (Light) or a black hole (Dark)."
+ "theme_hint": "Universe themes: a 3D starfield with 50,000 twinkling stars and star groups. Click anywhere for a white hole (Light) or a black hole (Dark).",
+ "about_stack": "Built with",
+ "about_licenses": "Open-source licenses",
+ "about_data": "Data folder: %s"
 }

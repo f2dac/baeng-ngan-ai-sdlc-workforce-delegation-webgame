@@ -311,5 +311,8 @@
  "theme_matrix": "Matrix Hacker",
  "theme_light": "Light Universe",
  "theme_dark": "Dark Universe",
- "theme_hint": "ユニバーステーマ：きらめく 5 万個の星と星団の 3D 星空。どこかをクリックするとホワイトホール（Light）またはブラックホール（Dark）が現れます。"
+ "theme_hint": "ユニバーステーマ：きらめく 5 万個の星と星団の 3D 星空。どこかをクリックするとホワイトホール（Light）またはブラックホール（Dark）が現れます。",
+ "about_stack": "使用技術",
+ "about_licenses": "オープンソースライセンス",
+ "about_data": "データフォルダー: %s"
 }

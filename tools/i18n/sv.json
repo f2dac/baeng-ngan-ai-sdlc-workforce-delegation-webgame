@@ -311,5 +311,8 @@
  "theme_matrix": "Matrix Hacker",
  "theme_light": "Light Universe",
  "theme_dark": "Dark Universe",
- "theme_hint": "Universumteman: en 3D-stjärnhimmel med 50 000 tindrande stjärnor i grupper. Klicka var som helst för ett vitt hål (Light) eller ett svart hål (Dark)."
+ "theme_hint": "Universumteman: en 3D-stjärnhimmel med 50 000 tindrande stjärnor i grupper. Klicka var som helst för ett vitt hål (Light) eller ett svart hål (Dark).",
+ "about_stack": "Byggt med",
+ "about_licenses": "Öppen källkod-licenser",
+ "about_data": "Datamapp: %s"
 }

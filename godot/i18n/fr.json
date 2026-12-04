@@ -311,5 +311,8 @@
  "theme_matrix": "Matrix Hacker",
  "theme_light": "Light Universe",
  "theme_dark": "Dark Universe",
- "theme_hint": "Thèmes univers : un champ 3D de 50 000 étoiles scintillantes en amas. Cliquez n'importe où pour un trou blanc (Light) ou un trou noir (Dark)."
+ "theme_hint": "Thèmes univers : un champ 3D de 50 000 étoiles scintillantes en amas. Cliquez n'importe où pour un trou blanc (Light) ou un trou noir (Dark).",
+ "about_stack": "Conçu avec",
+ "about_licenses": "Licences open source",
+ "about_data": "Dossier des données : %s"
 }

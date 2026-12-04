@@ -311,5 +311,8 @@
  "theme_matrix": "Matrix Hacker",
  "theme_light": "Light Universe",
  "theme_dark": "Dark Universe",
- "theme_hint": "سمات الكون: سماء نجوم ثلاثية الأبعاد بـ 50,000 نجم متلألئ وتجمعات نجمية. انقر في أي مكان لثقب أبيض (Light) أو ثقب أسود (Dark)."
+ "theme_hint": "سمات الكون: سماء نجوم ثلاثية الأبعاد بـ 50,000 نجم متلألئ وتجمعات نجمية. انقر في أي مكان لثقب أبيض (Light) أو ثقب أسود (Dark).",
+ "about_stack": "مبني باستخدام",
+ "about_licenses": "تراخيص مفتوحة المصدر",
+ "about_data": "مجلد البيانات: %s"
 }
