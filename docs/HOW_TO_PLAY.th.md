@@ -21,6 +21,7 @@
 
 <img src="media/screens/15_settings_ai.png" width="49%" alt="ตั้งค่า: ผู้ให้บริการ AI"> <img src="media/screens/16_settings_language.png" width="49%" alt="ตั้งค่า: 24 ภาษา">
 <img src="media/screens/17_settings_general.png" width="49%" alt="ตั้งค่า: ทั่วไป"> <img src="media/screens/18_settings_about.png" width="49%" alt="ตั้งค่า: เกี่ยวกับ">
+<img src="media/screens/themes/theme_matrix.png" width="32%" alt="Matrix Hacker"> <img src="media/screens/themes/theme_light_universe.png" width="32%" alt="Light Universe"> <img src="media/screens/themes/theme_dark_universe.png" width="32%" alt="Dark Universe">
 
 > ไม่มี AI? เปิด **ใช้คลังคำถามในตัว** ในหน้า Controller แล้วเล่นแบบออฟไลน์ด้วยคำถามภาษาไทย 150 ข้อ
 

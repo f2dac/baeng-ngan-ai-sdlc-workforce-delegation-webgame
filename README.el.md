@@ -84,6 +84,25 @@
 
 **[Οδηγός βήμα προς βήμα με στιγμιότυπο κάθε σελίδας →](docs/HOW_TO_PLAY.md)**
 
+<a id="themes"></a>
+
+## Θέματα
+
+Διαλέξτε εμφάνιση στις Ρυθμίσεις → Γενικά. Τα **Light Universe** και **Dark Universe** δείχνουν τρισδιάστατο ουρανό με περίπου 50.000 αστέρια που λαμπυρίζουν, σμήνη και νεφελώματα που έρχονται προς εσάς· κάθε κλικ ανοίγει λευκή ή μαύρη τρύπα που λυγίζει τα αστέρια γύρω της.
+
+<table>
+  <tr>
+    <td width="33%" align="center"><img src="docs/media/screens/themes/theme_matrix.png" alt="Matrix Hacker"><br><b>Matrix Hacker</b></td>
+    <td width="33%" align="center"><img src="docs/media/screens/themes/theme_light_universe.png" alt="Light Universe"><br><b>Light Universe</b></td>
+    <td width="33%" align="center"><img src="docs/media/screens/themes/theme_dark_universe.png" alt="Dark Universe"><br><b>Dark Universe</b></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td align="center"><img src="docs/media/screens/themes/theme_light_white_hole.png" alt="Light Universe: white hole"><br><sub>white hole</sub></td>
+    <td align="center"><img src="docs/media/screens/themes/theme_dark_black_hole.png" alt="Dark Universe: black hole"><br><sub>black hole</sub></td>
+  </tr>
+</table>
+
 <a id="features"></a>
 
 ## Δυνατότητες
@@ -94,6 +113,7 @@
 - Τύπος MBTI (π.χ. INTJ-A), κάρτες TCG σπανιότητας U / R / SR / SSR, γραφήματα ομάδας, λύσεις
 - Αναφορές PDF, κάρτες PNG, κοινοποίηση, ιστορικό με αναθεωρήσεις
 - 24 γλώσσες · τοπικό ή cloud AI (BYOK)
+- **Θέματα:** Matrix Hacker · Light Universe · Dark Universe ([↑](#themes))
 
 Πρώτα καλύπτονται οι υποχρεωτικές θέσεις, μετά ο ουγγρικός αλγόριθμος βρίσκει το καλύτερο σύνολο για όλη την ομάδα.
 

@@ -84,6 +84,25 @@ Build the installer from source (see Develop). Also works with local AI: LM Stud
 
 **[Step-by-step guide with a screenshot of every page →](docs/HOW_TO_PLAY.md)**
 
+<a id="themes"></a>
+
+## Themes
+
+Pick a look in Settings → General. **Light Universe** and **Dark Universe** draw a 3D starfield of about 50,000 twinkling stars with star groups and nebulae, flying toward you; every click opens a white hole or a black hole that bends the stars around it.
+
+<table>
+  <tr>
+    <td width="33%" align="center"><img src="docs/media/screens/themes/theme_matrix.png" alt="Matrix Hacker"><br><b>Matrix Hacker</b></td>
+    <td width="33%" align="center"><img src="docs/media/screens/themes/theme_light_universe.png" alt="Light Universe"><br><b>Light Universe</b></td>
+    <td width="33%" align="center"><img src="docs/media/screens/themes/theme_dark_universe.png" alt="Dark Universe"><br><b>Dark Universe</b></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td align="center"><img src="docs/media/screens/themes/theme_light_white_hole.png" alt="Light Universe: white hole"><br><sub>white hole</sub></td>
+    <td align="center"><img src="docs/media/screens/themes/theme_dark_black_hole.png" alt="Dark Universe: black hole"><br><sub>black hole</sub></td>
+  </tr>
+</table>
+
 <a id="features"></a>
 
 ## Features
@@ -94,6 +113,7 @@ Build the installer from source (see Develop). Also works with local AI: LM Stud
 - MBTI type (e.g. INTJ-A), TCG cards with rarity U / R / SR / SSR, team charts, answer key
 - PDF reports, PNG cards, sharing, history with revisions
 - 24 languages · works with local or cloud AI (BYOK)
+- **Themes:** Matrix Hacker · Light Universe · Dark Universe ([↑](#themes))
 
 Required positions are filled first, then the Hungarian algorithm finds the best total for the whole team.
 

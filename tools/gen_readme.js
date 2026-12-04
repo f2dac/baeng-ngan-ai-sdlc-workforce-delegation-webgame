@@ -7,6 +7,7 @@ const path = require("path");
 
 const root = path.join(__dirname, "..");
 const T = require("./readme_i18n");
+const TH = require("./readme_i18n_themes");
 const ORDER = ["en", "th", "zh-CN", "zh-TW", "ja", "ko", "vi", "id", "ms", "fil", "hi", "ar", "fr", "de", "es", "pt-BR", "it", "ru", "nl", "tr", "pl", "sv", "uk", "el"];
 const REPO = "f2dac/baeng-ngan-ai-sdlc-workforce-delegation-webgame";
 const WEB = "https://baeng-ngan.solfwareteam.workers.dev";
@@ -143,11 +144,31 @@ ${shots}
 
 **[${t.howMore} →](${how})**
 
+<a id="themes"></a>
+
+## ${TH[code][0]}
+
+${TH[code][1]}
+
+<table>
+  <tr>
+    <td width="33%" align="center"><img src="docs/media/screens/themes/theme_matrix.png" alt="Matrix Hacker"><br><b>Matrix Hacker</b></td>
+    <td width="33%" align="center"><img src="docs/media/screens/themes/theme_light_universe.png" alt="Light Universe"><br><b>Light Universe</b></td>
+    <td width="33%" align="center"><img src="docs/media/screens/themes/theme_dark_universe.png" alt="Dark Universe"><br><b>Dark Universe</b></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td align="center"><img src="docs/media/screens/themes/theme_light_white_hole.png" alt="Light Universe: white hole"><br><sub>white hole</sub></td>
+    <td align="center"><img src="docs/media/screens/themes/theme_dark_black_hole.png" alt="Dark Universe: black hole"><br><sub>black hole</sub></td>
+  </tr>
+</table>
+
 <a id="features"></a>
 
 ## ${t.nav[2]}
 
 ${t.features.map((f) => `- ${f}`).join("\n")}
+- **${TH[code][0]}:** Matrix Hacker · Light Universe · Dark Universe ([↑](#themes))
 
 ${t.matchText}
 
@@ -181,7 +202,7 @@ Sponsored by **A.I. MACHINE CO., LTD.** (https://www.aimachine.co.th/)
 }
 
 for (const code of ORDER) {
-  if (!T[code]) throw new Error("missing README text for " + code);
+  if (!T[code] || !TH[code]) throw new Error("missing README text for " + code);
   for (const k of ["tagline", "sub", "intro", "playWeb", "playWebNote", "playDesk", "playDeskNote", "howMore", "devText", "devMore", "matchText", "langName"]) if (!T[code][k]) throw new Error(code + " missing " + k);
   if (T[code].nav.length !== 6 || T[code].steps.length !== 8 || T[code].caps.length !== 4 || T[code].features.length !== 6) throw new Error(code + " has the wrong number of items");
   fs.writeFileSync(path.join(root, file(code)), readme(code));

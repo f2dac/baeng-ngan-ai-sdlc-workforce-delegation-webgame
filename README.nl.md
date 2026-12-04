@@ -84,6 +84,25 @@ Bouw de installer uit de broncode (zie Ontwikkelen). Werkt ook met lokale AI: LM
 
 **[Stapsgewijze gids met een screenshot van elke pagina →](docs/HOW_TO_PLAY.md)**
 
+<a id="themes"></a>
+
+## Thema's
+
+Kies het uiterlijk in Instellingen → Algemeen. **Light Universe** en **Dark Universe** tonen een 3D-sterrenhemel met zo'n 50.000 twinkelende sterren, sterrengroepen en nevels die op je af vliegen; elke klik opent een wit of zwart gat dat de sterren eromheen buigt.
+
+<table>
+  <tr>
+    <td width="33%" align="center"><img src="docs/media/screens/themes/theme_matrix.png" alt="Matrix Hacker"><br><b>Matrix Hacker</b></td>
+    <td width="33%" align="center"><img src="docs/media/screens/themes/theme_light_universe.png" alt="Light Universe"><br><b>Light Universe</b></td>
+    <td width="33%" align="center"><img src="docs/media/screens/themes/theme_dark_universe.png" alt="Dark Universe"><br><b>Dark Universe</b></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td align="center"><img src="docs/media/screens/themes/theme_light_white_hole.png" alt="Light Universe: white hole"><br><sub>white hole</sub></td>
+    <td align="center"><img src="docs/media/screens/themes/theme_dark_black_hole.png" alt="Dark Universe: black hole"><br><sub>black hole</sub></td>
+  </tr>
+</table>
+
 <a id="features"></a>
 
 ## Functies
@@ -94,6 +113,7 @@ Bouw de installer uit de broncode (zie Ontwikkelen). Werkt ook met lokale AI: LM
 - MBTI-type (bijv. INTJ-A), TCG-kaarten met zeldzaamheid U / R / SR / SSR, teamgrafieken, antwoordsleutel
 - PDF-rapporten, PNG-kaarten, delen, geschiedenis met revisies
 - 24 talen · lokale of cloud-AI (BYOK)
+- **Thema's:** Matrix Hacker · Light Universe · Dark Universe ([↑](#themes))
 
 Verplichte functies worden eerst ingevuld, daarna zoekt het Hongaarse algoritme het beste totaal voor het hele team.
 

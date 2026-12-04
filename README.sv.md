@@ -84,6 +84,25 @@ Bygg installationsprogrammet från källkoden (se Utveckla). Fungerar även med 
 
 **[Steg-för-steg-guide med skärmbild av varje sida →](docs/HOW_TO_PLAY.md)**
 
+<a id="themes"></a>
+
+## Teman
+
+Välj utseende under Inställningar → Allmänt. **Light Universe** och **Dark Universe** visar en 3D-stjärnhimmel med cirka 50 000 tindrande stjärnor, stjärngrupper och nebulosor som flyger mot dig; varje klick öppnar ett vitt eller svart hål som böjer stjärnorna runt omkring.
+
+<table>
+  <tr>
+    <td width="33%" align="center"><img src="docs/media/screens/themes/theme_matrix.png" alt="Matrix Hacker"><br><b>Matrix Hacker</b></td>
+    <td width="33%" align="center"><img src="docs/media/screens/themes/theme_light_universe.png" alt="Light Universe"><br><b>Light Universe</b></td>
+    <td width="33%" align="center"><img src="docs/media/screens/themes/theme_dark_universe.png" alt="Dark Universe"><br><b>Dark Universe</b></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td align="center"><img src="docs/media/screens/themes/theme_light_white_hole.png" alt="Light Universe: white hole"><br><sub>white hole</sub></td>
+    <td align="center"><img src="docs/media/screens/themes/theme_dark_black_hole.png" alt="Dark Universe: black hole"><br><sub>black hole</sub></td>
+  </tr>
+</table>
+
 <a id="features"></a>
 
 ## Funktioner
@@ -94,6 +113,7 @@ Bygg installationsprogrammet från källkoden (se Utveckla). Fungerar även med 
 - MBTI-typ (t.ex. INTJ-A), TCG-kort med sällsynthet U / R / SR / SSR, teamdiagram, facit
 - PDF-rapporter, PNG-kort, delning, historik med revisioner
 - 24 språk · lokal eller moln-AI (BYOK)
+- **Teman:** Matrix Hacker · Light Universe · Dark Universe ([↑](#themes))
 
 Obligatoriska roller fylls först, sedan hittar den ungerska algoritmen den bästa summan för hela teamet.
 

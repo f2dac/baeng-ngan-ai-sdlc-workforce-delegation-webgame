@@ -84,6 +84,25 @@
 
 **[Покрокова інструкція зі скриншотом кожної сторінки →](docs/HOW_TO_PLAY.md)**
 
+<a id="themes"></a>
+
+## Теми
+
+Оберіть вигляд у Налаштування → Загальні. **Light Universe** і **Dark Universe** — це 3D-небо з близько 50 000 мерехтливих зірок, скупчень і туманностей, що летить на вас; кожне клацання відкриває білу або чорну діру, яка викривляє зірки довкола.
+
+<table>
+  <tr>
+    <td width="33%" align="center"><img src="docs/media/screens/themes/theme_matrix.png" alt="Matrix Hacker"><br><b>Matrix Hacker</b></td>
+    <td width="33%" align="center"><img src="docs/media/screens/themes/theme_light_universe.png" alt="Light Universe"><br><b>Light Universe</b></td>
+    <td width="33%" align="center"><img src="docs/media/screens/themes/theme_dark_universe.png" alt="Dark Universe"><br><b>Dark Universe</b></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td align="center"><img src="docs/media/screens/themes/theme_light_white_hole.png" alt="Light Universe: white hole"><br><sub>white hole</sub></td>
+    <td align="center"><img src="docs/media/screens/themes/theme_dark_black_hole.png" alt="Dark Universe: black hole"><br><sub>black hole</sub></td>
+  </tr>
+</table>
+
 <a id="features"></a>
 
 ## Можливості
@@ -94,6 +113,7 @@
 - Тип MBTI (напр. INTJ-A), картки TCG з рідкісністю U / R / SR / SSR, графіки команди, розбір відповідей
 - PDF-звіти, PNG-картки, поширення, історія з ревізіями
 - 24 мови · локальний або хмарний ІІ (BYOK)
+- **Теми:** Matrix Hacker · Light Universe · Dark Universe ([↑](#themes))
 
 Спершу заповнюються обов'язкові посади, потім угорський алгоритм знаходить найкращу суму для всієї команди.
 

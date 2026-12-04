@@ -84,6 +84,25 @@
 
 **[附每个页面截图的分步指南 →](docs/HOW_TO_PLAY.md)**
 
+<a id="themes"></a>
+
+## 主题
+
+在 设置 → 常规 中选择外观。**Light Universe** 和 **Dark Universe** 会绘制约 5 万颗闪烁星星组成的 3D 星空，带星团和星云并向你飞来；每次点击都会出现弯曲周围星光的白洞或黑洞。
+
+<table>
+  <tr>
+    <td width="33%" align="center"><img src="docs/media/screens/themes/theme_matrix.png" alt="Matrix Hacker"><br><b>Matrix Hacker</b></td>
+    <td width="33%" align="center"><img src="docs/media/screens/themes/theme_light_universe.png" alt="Light Universe"><br><b>Light Universe</b></td>
+    <td width="33%" align="center"><img src="docs/media/screens/themes/theme_dark_universe.png" alt="Dark Universe"><br><b>Dark Universe</b></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td align="center"><img src="docs/media/screens/themes/theme_light_white_hole.png" alt="Light Universe: white hole"><br><sub>white hole</sub></td>
+    <td align="center"><img src="docs/media/screens/themes/theme_dark_black_hole.png" alt="Dark Universe: black hole"><br><sub>black hole</sub></td>
+  </tr>
+</table>
+
 <a id="features"></a>
 
 ## 功能
@@ -94,6 +113,7 @@
 - MBTI 类型（如 INTJ-A）、U / R / SR / SSR 稀有度的 TCG 卡牌、团队图表、答案解析
 - PDF 报告、PNG 卡牌、分享、带版本的历史记录
 - 24 种语言 · 支持本地或云端 AI（BYOK）
+- **主题:** Matrix Hacker · Light Universe · Dark Universe ([↑](#themes))
 
 先填满必需岗位，再用匈牙利算法求出全队总分最高的分配。
 

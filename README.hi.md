@@ -84,6 +84,25 @@
 
 **[हर पेज के स्क्रीनशॉट के साथ चरण-दर-चरण गाइड →](docs/HOW_TO_PLAY.md)**
 
+<a id="themes"></a>
+
+## थीम
+
+सेटिंग्स → सामान्य में रूप चुनें। **Light Universe** और **Dark Universe** लगभग 50,000 टिमटिमाते तारों, तारा समूहों और नीहारिकाओं वाला 3D आकाश दिखाते हैं जो आपकी ओर बढ़ता है; हर क्लिक पर व्हाइट होल या ब्लैक होल खुलता है जो आसपास के तारों को मोड़ देता है।
+
+<table>
+  <tr>
+    <td width="33%" align="center"><img src="docs/media/screens/themes/theme_matrix.png" alt="Matrix Hacker"><br><b>Matrix Hacker</b></td>
+    <td width="33%" align="center"><img src="docs/media/screens/themes/theme_light_universe.png" alt="Light Universe"><br><b>Light Universe</b></td>
+    <td width="33%" align="center"><img src="docs/media/screens/themes/theme_dark_universe.png" alt="Dark Universe"><br><b>Dark Universe</b></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td align="center"><img src="docs/media/screens/themes/theme_light_white_hole.png" alt="Light Universe: white hole"><br><sub>white hole</sub></td>
+    <td align="center"><img src="docs/media/screens/themes/theme_dark_black_hole.png" alt="Dark Universe: black hole"><br><sub>black hole</sub></td>
+  </tr>
+</table>
+
 <a id="features"></a>
 
 ## विशेषताएँ
@@ -94,6 +113,7 @@
 - MBTI प्रकार (जैसे INTJ-A), U / R / SR / SSR दुर्लभता वाले TCG कार्ड, टीम चार्ट, उत्तर कुंजी
 - PDF रिपोर्ट, PNG कार्ड, शेयरिंग, संशोधनों वाला इतिहास
 - 24 भाषाएँ · लोकल या क्लाउड AI (BYOK)
+- **थीम:** Matrix Hacker · Light Universe · Dark Universe ([↑](#themes))
 
 पहले ज़रूरी पोज़िशन भरी जाती हैं, फिर हंगेरियन एल्गोरिदम पूरी टीम का सबसे अच्छा कुल ढूँढता है।
 

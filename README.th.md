@@ -84,6 +84,25 @@
 
 **[คู่มือทีละขั้นตอน พร้อมภาพทุกหน้า →](docs/HOW_TO_PLAY.th.md)**
 
+<a id="themes"></a>
+
+## ธีม
+
+เลือกหน้าตาได้ที่ ตั้งค่า → ทั่วไป **Light Universe** และ **Dark Universe** เป็นท้องฟ้าดาว 3 มิติประมาณ 50,000 ดวง กระพริบ รวมกลุ่มเป็นกระจุกดาวและเนบิวลา เคลื่อนเข้าหาผู้เล่น คลิกตรงไหนจะเกิดหลุมขาวหรือหลุมดำที่ดึงหรือผลักดาวรอบ ๆ
+
+<table>
+  <tr>
+    <td width="33%" align="center"><img src="docs/media/screens/themes/theme_matrix.png" alt="Matrix Hacker"><br><b>Matrix Hacker</b></td>
+    <td width="33%" align="center"><img src="docs/media/screens/themes/theme_light_universe.png" alt="Light Universe"><br><b>Light Universe</b></td>
+    <td width="33%" align="center"><img src="docs/media/screens/themes/theme_dark_universe.png" alt="Dark Universe"><br><b>Dark Universe</b></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td align="center"><img src="docs/media/screens/themes/theme_light_white_hole.png" alt="Light Universe: white hole"><br><sub>white hole</sub></td>
+    <td align="center"><img src="docs/media/screens/themes/theme_dark_black_hole.png" alt="Dark Universe: black hole"><br><sub>black hole</sub></td>
+  </tr>
+</table>
+
 <a id="features"></a>
 
 ## ความสามารถ
@@ -94,6 +113,7 @@
 - MBTI (เช่น INTJ-A) การ์ด TCG ระดับ U / R / SR / SSR กราฟทีม และเฉลยคำตอบ
 - รายงาน PDF การ์ด PNG การแชร์ และประวัติพร้อม Revision
 - 24 ภาษา · ใช้ AI ในเครื่องหรือบนคลาวด์ (BYOK)
+- **ธีม:** Matrix Hacker · Light Universe · Dark Universe ([↑](#themes))
 
 จัดตำแหน่งที่บังคับก่อน จากนั้นใช้ Hungarian algorithm หาผลรวมที่ดีที่สุดของทั้งทีม
 

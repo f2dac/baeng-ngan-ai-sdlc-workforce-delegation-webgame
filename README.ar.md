@@ -84,6 +84,25 @@
 
 **[دليل خطوة بخطوة مع لقطة شاشة لكل صفحة →](docs/HOW_TO_PLAY.md)**
 
+<a id="themes"></a>
+
+## السمات
+
+اختر المظهر من الإعدادات ← عام. تعرض **Light Universe** و**Dark Universe** سماءً ثلاثية الأبعاد بنحو 50,000 نجم متلألئ مع تجمعات وسُدُم تتجه نحوك؛ وكل نقرة تفتح ثقبًا أبيض أو ثقبًا أسود يحني النجوم من حوله.
+
+<table>
+  <tr>
+    <td width="33%" align="center"><img src="docs/media/screens/themes/theme_matrix.png" alt="Matrix Hacker"><br><b>Matrix Hacker</b></td>
+    <td width="33%" align="center"><img src="docs/media/screens/themes/theme_light_universe.png" alt="Light Universe"><br><b>Light Universe</b></td>
+    <td width="33%" align="center"><img src="docs/media/screens/themes/theme_dark_universe.png" alt="Dark Universe"><br><b>Dark Universe</b></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td align="center"><img src="docs/media/screens/themes/theme_light_white_hole.png" alt="Light Universe: white hole"><br><sub>white hole</sub></td>
+    <td align="center"><img src="docs/media/screens/themes/theme_dark_black_hole.png" alt="Dark Universe: black hole"><br><sub>black hole</sub></td>
+  </tr>
+</table>
+
 <a id="features"></a>
 
 ## المزايا
@@ -94,6 +113,7 @@
 - نوع MBTI (مثل INTJ-A)، بطاقات TCG بندرة U / R / SR / SSR، رسوم الفريق، مفتاح الإجابات
 - تقارير PDF، بطاقات PNG، مشاركة، سجل مع مراجعات
 - 24 لغة · ذكاء اصطناعي محلي أو سحابي (BYOK)
+- **السمات:** Matrix Hacker · Light Universe · Dark Universe ([↑](#themes))
 
 تُملأ المناصب الإلزامية أولًا، ثم تجد الخوارزمية المجرية أفضل مجموع للفريق كله.
 
