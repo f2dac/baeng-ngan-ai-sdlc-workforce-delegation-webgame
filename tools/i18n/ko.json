@@ -306,5 +306,10 @@
  "answer_time": "%s초",
  "best_for_role": "%s에 가장 맞는 선택지: %s",
  "points_total": "답변으로 얻은 점수 (획득 / 최대)",
- "answer_key_hint": "▶ = 고른 답 · 각 선택지 뒤: 포지션별 점수(1–3)와 MBTI 태그 · %s 강조"
+ "answer_key_hint": "▶ = 고른 답 · 각 선택지 뒤: 포지션별 점수(1–3)와 MBTI 태그 · %s 강조",
+ "theme": "테마",
+ "theme_matrix": "Matrix Hacker",
+ "theme_light": "Light Universe",
+ "theme_dark": "Dark Universe",
+ "theme_hint": "우주 테마: 반짝이는 별 5만 개와 성단이 있는 3D 별하늘. 아무 곳이나 클릭하면 화이트홀(Light) 또는 블랙홀(Dark)이 생깁니다."
 }

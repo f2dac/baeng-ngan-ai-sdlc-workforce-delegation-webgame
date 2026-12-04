@@ -306,5 +306,10 @@
  "answer_time": "%s s",
  "best_for_role": "Optie die het best past bij %s: %s",
  "points_total": "Punten uit de antwoorden (behaald / mogelijk)",
- "answer_key_hint": "▶ = gekozen antwoord · na elke optie: punten per functie (1–3) en MBTI-tags · %s gemarkeerd"
+ "answer_key_hint": "▶ = gekozen antwoord · na elke optie: punten per functie (1–3) en MBTI-tags · %s gemarkeerd",
+ "theme": "Thema",
+ "theme_matrix": "Matrix Hacker",
+ "theme_light": "Light Universe",
+ "theme_dark": "Dark Universe",
+ "theme_hint": "Universumthema's: een 3D-sterrenveld met 50.000 twinkelende sterren in groepen. Klik ergens voor een wit gat (Light) of een zwart gat (Dark)."
 }

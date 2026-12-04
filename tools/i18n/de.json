@@ -306,5 +306,10 @@
  "answer_time": "%s s",
  "best_for_role": "Passendste Option für %s: %s",
  "points_total": "Punkte aus den Antworten (erreicht / möglich)",
- "answer_key_hint": "▶ = gewählte Antwort · nach jeder Option: Punkte je Position (1–3) und MBTI-Tags · %s ist hervorgehoben"
+ "answer_key_hint": "▶ = gewählte Antwort · nach jeder Option: Punkte je Position (1–3) und MBTI-Tags · %s ist hervorgehoben",
+ "theme": "Design",
+ "theme_matrix": "Matrix Hacker",
+ "theme_light": "Light Universe",
+ "theme_dark": "Dark Universe",
+ "theme_hint": "Universum-Designs: ein 3D-Sternenfeld mit 50.000 funkelnden Sternen und Sterngruppen. Klicke irgendwo für ein Weißes Loch (Light) oder ein Schwarzes Loch (Dark)."
 }

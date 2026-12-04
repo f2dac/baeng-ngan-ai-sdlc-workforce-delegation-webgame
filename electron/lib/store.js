@@ -24,6 +24,7 @@ const DEFAULTS = {
     saveHistory: true,
     askSave: true,
     questionsPerPerson: 15,
+    theme: "matrix",          // matrix | light_universe | dark_universe
     fastMode: true,          // low reasoning effort + parallel requests while writing questions
     parallel: 0,             // 0 = auto (cloud 6, local 1)
   },

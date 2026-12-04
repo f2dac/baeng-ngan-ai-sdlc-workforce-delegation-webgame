@@ -54,6 +54,9 @@ func _ready() -> void:
 	nav.add_child(back)
 	var r: Dictionary = await Bridge.call_api("providers.list")
 	_providers = r["data"] if r.get("ok", false) else FALLBACK_PROVIDERS
+	if Game.has_meta("settings_tab"):
+		_tab = str(Game.get_meta("settings_tab"))
+		Game.remove_meta("settings_tab")
 	_build_tabs()
 	_show()
 
@@ -436,6 +439,26 @@ func _lang_tab() -> void:
 func _general_tab() -> void:
 	_title(Loc.t("tab_general"))
 	var g: Dictionary = Config.data["general"]
+	# theme toggle: Matrix Hacker / Light Universe / Dark Universe (applies right away)
+	_content.add_child(UI.label(Loc.t("theme"), 17, UI.CYAN, true))
+	var th := HBoxContainer.new()
+	th.add_theme_constant_override("separation", 10)
+	_content.add_child(th)
+	var cur_theme := str(g.get("theme", "matrix"))
+	for t in [["matrix", "theme_matrix"], ["light_universe", "theme_light"], ["dark_universe", "theme_dark"]]:
+		var tid: String = t[0]
+		var tb := UI.button(("▶ " if tid == cur_theme else "") + Loc.t(t[1]), 16, UI.PINK if tid == cur_theme else UI.GREEN)
+		tb.custom_minimum_size = Vector2(0, 48)
+		tb.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+		tb.pressed.connect(func():
+			if tid == str(Config.g("theme", "matrix")):
+				return
+			await Config.save({"general": {"theme": tid}})
+			Game.set_meta("settings_tab", "general")
+			Game.goto(Game.SCENE_SETTINGS))
+		th.add_child(tb)
+	_content.add_child(UI.label(Loc.t("theme_hint"), 13, UI.DIM, false, true))
+	_content.add_child(UI.spacer(6))
 	var ts := UI.spin(float(g["defaultTeamSize"]), 1, Game.MAX_MEMBERS, 1)
 	ts.value_changed.connect(func(v): _gset("defaultTeamSize", int(v)))
 	_field(Loc.t("default_team_size"), ts)

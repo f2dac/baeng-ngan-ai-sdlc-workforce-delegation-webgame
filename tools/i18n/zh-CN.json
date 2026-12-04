@@ -306,5 +306,10 @@
  "answer_time": "%s 秒",
  "best_for_role": "最适合 %s 的选项：%s",
  "points_total": "答案获得的分数（获得 / 满分）",
- "answer_key_hint": "▶ = 所选答案 · 每个选项后：给各岗位的分数（1–3）和 MBTI 标签 · 高亮 %s"
+ "answer_key_hint": "▶ = 所选答案 · 每个选项后：给各岗位的分数（1–3）和 MBTI 标签 · 高亮 %s",
+ "theme": "主题",
+ "theme_matrix": "Matrix Hacker",
+ "theme_light": "Light Universe",
+ "theme_dark": "Dark Universe",
+ "theme_hint": "宇宙主题：5 万颗闪烁星星与星团组成的 3D 星空。点击任意处出现白洞（Light）或黑洞（Dark）。"
 }

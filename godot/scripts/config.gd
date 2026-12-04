@@ -11,7 +11,7 @@ const DEFAULTS := {
 	"general": {
 		"temperature": 0.7, "timeoutSec": 300, "contextChars": 24000, "batchSize": 5, "sendImages": true,
 		"defaultTeamSize": 10, "defaultDays": 60, "crt": true, "matrixRain": true, "typewriter": true,
-		"fullscreen": false, "saveHistory": true, "askSave": true, "questionsPerPerson": 15,
+		"fullscreen": false, "saveHistory": true, "askSave": true, "questionsPerPerson": 15, "theme": "matrix",
 	},
 }
 

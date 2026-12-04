@@ -306,5 +306,10 @@
  "answer_time": "%s s",
  "best_for_role": "Pinakaangkop na pagpipilian para sa %s: %s",
  "points_total": "Puntos mula sa mga sagot (nakuha / posible)",
- "answer_key_hint": "▶ = napiling sagot · pagkatapos ng bawat pagpipilian: puntos sa bawat posisyon (1–3) at MBTI tag · naka-highlight ang %s"
+ "answer_key_hint": "▶ = napiling sagot · pagkatapos ng bawat pagpipilian: puntos sa bawat posisyon (1–3) at MBTI tag · naka-highlight ang %s",
+ "theme": "Tema",
+ "theme_matrix": "Matrix Hacker",
+ "theme_light": "Light Universe",
+ "theme_dark": "Dark Universe",
+ "theme_hint": "Mga temang universe: 3D na kalangitan na may 50,000 kumikislap na bituin at mga kumpol. Mag-click para sa white hole (Light) o black hole (Dark)."
 }

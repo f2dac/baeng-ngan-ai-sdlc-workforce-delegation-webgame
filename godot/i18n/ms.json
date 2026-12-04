@@ -306,5 +306,10 @@
  "answer_time": "%s s",
  "best_for_role": "Pilihan paling sesuai untuk %s: %s",
  "points_total": "Mata daripada jawapan (diperoleh / maksimum)",
- "answer_key_hint": "▶ = jawapan dipilih · selepas setiap pilihan: mata untuk setiap jawatan (1–3) dan tag MBTI · %s diserlahkan"
+ "answer_key_hint": "▶ = jawapan dipilih · selepas setiap pilihan: mata untuk setiap jawatan (1–3) dan tag MBTI · %s diserlahkan",
+ "theme": "Tema",
+ "theme_matrix": "Matrix Hacker",
+ "theme_light": "Light Universe",
+ "theme_dark": "Dark Universe",
+ "theme_hint": "Tema alam semesta: langit 3D dengan 50,000 bintang berkelip dan gugusan bintang. Klik di mana-mana untuk lubang putih (Light) atau lubang hitam (Dark)."
 }

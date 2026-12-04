@@ -306,5 +306,10 @@
  "answer_time": "%s 秒",
  "best_for_role": "最適合 %s 的選項：%s",
  "points_total": "答案獲得的分數（獲得 / 滿分）",
- "answer_key_hint": "▶ = 所選答案 · 每個選項後：給各職位的分數（1–3）和 MBTI 標籤 · 標示 %s"
+ "answer_key_hint": "▶ = 所選答案 · 每個選項後：給各職位的分數（1–3）和 MBTI 標籤 · 標示 %s",
+ "theme": "主題",
+ "theme_matrix": "Matrix Hacker",
+ "theme_light": "Light Universe",
+ "theme_dark": "Dark Universe",
+ "theme_hint": "宇宙主題：5 萬顆閃爍星星與星團組成的 3D 星空。點擊任意處出現白洞（Light）或黑洞（Dark）。"
 }

@@ -306,5 +306,10 @@
  "answer_time": "%s giây",
  "best_for_role": "Lựa chọn hợp nhất với %s: %s",
  "points_total": "Điểm từ các câu trả lời (đạt / tối đa)",
- "answer_key_hint": "▶ = câu đã chọn · sau mỗi lựa chọn: điểm cho từng vị trí (1–3) và thẻ MBTI · %s được tô sáng"
+ "answer_key_hint": "▶ = câu đã chọn · sau mỗi lựa chọn: điểm cho từng vị trí (1–3) và thẻ MBTI · %s được tô sáng",
+ "theme": "Giao diện",
+ "theme_matrix": "Matrix Hacker",
+ "theme_light": "Light Universe",
+ "theme_dark": "Dark Universe",
+ "theme_hint": "Giao diện vũ trụ: bầu trời 3D với 50.000 ngôi sao lấp lánh và các cụm sao. Nhấp bất kỳ đâu để mở hố trắng (Light) hoặc hố đen (Dark)."
 }
