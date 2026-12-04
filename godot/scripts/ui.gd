@@ -4,6 +4,7 @@ extends RefCounted
 const FONT_BOLD = preload("res://assets/fonts/Kanit-SemiBold.ttf")
 const MatrixRain = preload("res://scripts/matrix_rain.gd")
 const GearIcon = preload("res://scripts/gear_icon.gd")
+const Starfield = preload("res://scripts/starfield.gd")
 
 const GREEN := Color("39ff88")
 const CYAN := Color("4dd0e1")
@@ -171,6 +172,13 @@ static func decorate(root: Control) -> void:
 	bg.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	bg.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	root.add_child(bg)
+	# theme: "matrix" (hacker green, default), "light_universe" or "dark_universe" (3D starfield)
+	var theme := str(Config.g("theme", "matrix"))
+	if theme == "light_universe" or theme == "dark_universe":
+		var sky := Starfield.new()
+		sky.light = theme == "light_universe"
+		root.add_child(sky)
+		return
 	if Config.g("matrixRain", true):
 		var rain := MatrixRain.new()
 		root.add_child(rain)

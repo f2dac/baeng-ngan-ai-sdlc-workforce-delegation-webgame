@@ -306,5 +306,10 @@
  "answer_time": "%s s",
  "best_for_role": "Opção que mais combina com %s: %s",
  "points_total": "Pontos obtidos nas respostas (obtidos / possíveis)",
- "answer_key_hint": "▶ = resposta escolhida · após cada opção: pontos para cada função (1–3) e tags MBTI · %s em destaque"
+ "answer_key_hint": "▶ = resposta escolhida · após cada opção: pontos para cada função (1–3) e tags MBTI · %s em destaque",
+ "theme": "Tema",
+ "theme_matrix": "Matrix Hacker",
+ "theme_light": "Light Universe",
+ "theme_dark": "Dark Universe",
+ "theme_hint": "Temas de universo: um céu 3D com 50.000 estrelas cintilantes em aglomerados. Clique em qualquer lugar para um buraco branco (Light) ou um buraco negro (Dark)."
 }

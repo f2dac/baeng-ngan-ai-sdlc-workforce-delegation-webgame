@@ -306,5 +306,10 @@
  "answer_time": "%s s",
  "best_for_role": "Opzione più adatta a %s: %s",
  "points_total": "Punti ottenuti dalle risposte (ottenuti / possibili)",
- "answer_key_hint": "▶ = risposta scelta · dopo ogni opzione: punti per ogni ruolo (1–3) e tag MBTI · %s evidenziato"
+ "answer_key_hint": "▶ = risposta scelta · dopo ogni opzione: punti per ogni ruolo (1–3) e tag MBTI · %s evidenziato",
+ "theme": "Tema",
+ "theme_matrix": "Matrix Hacker",
+ "theme_light": "Light Universe",
+ "theme_dark": "Dark Universe",
+ "theme_hint": "Temi universo: un campo 3D di 50.000 stelle che brillano in ammassi. Clicca ovunque per un buco bianco (Light) o un buco nero (Dark)."
 }

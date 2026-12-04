@@ -17,7 +17,7 @@ Open **Settings** (the gear at the top right of every page).
 - **AI provider:** connect a provider. Local: LM Studio, Ollama or Docker Model Runner (no key). Cloud: OpenAI, Anthropic, Gemini, OpenRouter, LLM Gateway or any OpenAI-compatible API (paste your own key). Press **Connect**, then pick a model.
   On the web version keys stay in your browser only.
 - **Language:** 24 languages. The game, the AI-written questions and the PDF reports use the language you pick.
-- **General:** questions per person (10–30, default 15), default team size and internship length, visual effects, history and save options, log files.
+- **General:** theme (**Matrix Hacker**, **Light Universe** or **Dark Universe**: a 3D starfield of 50,000 twinkling stars; click for a white hole or black hole), questions per person (10–30, default 15), default team size and internship length, visual effects, history and save options, log files.
 
 <img src="media/screens/15_settings_ai.png" width="49%" alt="Settings: AI provider"> <img src="media/screens/16_settings_language.png" width="49%" alt="Settings: 24 languages">
 <img src="media/screens/17_settings_general.png" width="49%" alt="Settings: general"> <img src="media/screens/18_settings_about.png" width="49%" alt="Settings: about">

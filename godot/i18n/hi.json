@@ -306,5 +306,10 @@
  "answer_time": "%s से",
  "best_for_role": "%s के लिए सबसे उपयुक्त विकल्प: %s",
  "points_total": "उत्तरों से मिले अंक (मिले / संभव)",
- "answer_key_hint": "▶ = चुना गया उत्तर · हर विकल्प के बाद: हर पद के अंक (1–3) और MBTI टैग · %s हाइलाइट"
+ "answer_key_hint": "▶ = चुना गया उत्तर · हर विकल्प के बाद: हर पद के अंक (1–3) और MBTI टैग · %s हाइलाइट",
+ "theme": "थीम",
+ "theme_matrix": "Matrix Hacker",
+ "theme_light": "Light Universe",
+ "theme_dark": "Dark Universe",
+ "theme_hint": "ब्रह्मांड थीम: 50,000 टिमटिमाते तारों और तारा समूहों वाला 3D आकाश। व्हाइट होल (Light) या ब्लैक होल (Dark) के लिए कहीं भी क्लिक करें।"
 }

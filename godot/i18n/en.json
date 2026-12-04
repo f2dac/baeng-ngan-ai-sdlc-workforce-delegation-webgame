@@ -306,5 +306,10 @@
  "answer_time": "%s s",
  "best_for_role": "Option that fits %s best: %s",
  "points_total": "Points collected from the answers (got / possible)",
- "answer_key_hint": "▶ = the answer chosen · after each option: the points it gives each position (1–3) and its MBTI tags · %s is highlighted"
+ "answer_key_hint": "▶ = the answer chosen · after each option: the points it gives each position (1–3) and its MBTI tags · %s is highlighted",
+ "theme": "Theme",
+ "theme_matrix": "Matrix Hacker",
+ "theme_light": "Light Universe",
+ "theme_dark": "Dark Universe",
+ "theme_hint": "Universe themes: a 3D starfield with 50,000 twinkling stars and star groups. Click anywhere for a white hole (Light) or a black hole (Dark)."
 }

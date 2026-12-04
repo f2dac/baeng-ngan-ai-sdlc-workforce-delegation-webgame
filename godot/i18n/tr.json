@@ -306,5 +306,10 @@
  "answer_time": "%s sn",
  "best_for_role": "%s için en uygun seçenek: %s",
  "points_total": "Cevaplardan alınan puan (alınan / mümkün)",
- "answer_key_hint": "▶ = seçilen cevap · her seçenekten sonra: her pozisyona verdiği puan (1–3) ve MBTI etiketleri · %s vurgulu"
+ "answer_key_hint": "▶ = seçilen cevap · her seçenekten sonra: her pozisyona verdiği puan (1–3) ve MBTI etiketleri · %s vurgulu",
+ "theme": "Tema",
+ "theme_matrix": "Matrix Hacker",
+ "theme_light": "Light Universe",
+ "theme_dark": "Dark Universe",
+ "theme_hint": "Evren temaları: 50.000 parıldayan yıldız ve yıldız kümelerinden oluşan 3B gökyüzü. Beyaz delik (Light) ya da kara delik (Dark) için herhangi bir yere tıklayın."
 }
