@@ -311,5 +311,8 @@
  "theme_matrix": "Matrix Hacker",
  "theme_light": "Light Universe",
  "theme_dark": "Dark Universe",
- "theme_hint": "Evren temaları: 50.000 parıldayan yıldız ve yıldız kümelerinden oluşan 3B gökyüzü. Beyaz delik (Light) ya da kara delik (Dark) için herhangi bir yere tıklayın."
+ "theme_hint": "Evren temaları: 50.000 parıldayan yıldız ve yıldız kümelerinden oluşan 3B gökyüzü. Beyaz delik (Light) ya da kara delik (Dark) için herhangi bir yere tıklayın.",
+ "about_stack": "Kullanılan teknolojiler",
+ "about_licenses": "Açık kaynak lisansları",
+ "about_data": "Veri klasörü: %s"
 }

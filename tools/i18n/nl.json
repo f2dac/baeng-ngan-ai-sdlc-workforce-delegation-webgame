@@ -311,5 +311,8 @@
  "theme_matrix": "Matrix Hacker",
  "theme_light": "Light Universe",
  "theme_dark": "Dark Universe",
- "theme_hint": "Universumthema's: een 3D-sterrenveld met 50.000 twinkelende sterren in groepen. Klik ergens voor een wit gat (Light) of een zwart gat (Dark)."
+ "theme_hint": "Universumthema's: een 3D-sterrenveld met 50.000 twinkelende sterren in groepen. Klik ergens voor een wit gat (Light) of een zwart gat (Dark).",
+ "about_stack": "Gebouwd met",
+ "about_licenses": "Opensourcelicenties",
+ "about_data": "Gegevensmap: %s"
 }

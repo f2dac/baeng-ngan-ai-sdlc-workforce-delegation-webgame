@@ -179,12 +179,10 @@ static func decorate(root: Control) -> void:
 		sky.light = theme == "light_universe"
 		root.add_child(sky)
 		return
-	if Config.g("matrixRain", true):
-		var rain := MatrixRain.new()
-		root.add_child(rain)
-		rain.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
-	if not Config.g("crt", true):
-		return
+	# rain and CRT are always added and follow their settings live (toggling them in Settings applies at once)
+	var rain := MatrixRain.new()
+	root.add_child(rain)
+	rain.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	var layer := CanvasLayer.new()
 	layer.layer = 10
 	root.add_child(layer)
@@ -197,6 +195,14 @@ static func decorate(root: Control) -> void:
 	mat.shader = sh
 	crt.material = mat
 	layer.add_child(crt)
+	layer.visible = bool(Config.g("crt", true))
+	var sync := func():
+		if is_instance_valid(layer):
+			layer.visible = bool(Config.g("crt", true))
+	Config.saved.connect(sync)
+	layer.tree_exiting.connect(func():
+		if Config.saved.is_connected(sync):
+			Config.saved.disconnect(sync))
 
 
 # Full-screen margin + vbox, returns the vbox.
@@ -241,6 +247,46 @@ static func spacer(h: float = 8.0) -> Control:
 	var c := Control.new()
 	c.custom_minimum_size = Vector2(0, h)
 	return c
+
+
+# Shields-style badge: grey label on the left, coloured value on the right (like the README badges).
+static func badge(label_text: String, value: String, color: Color, size: int = 13) -> HBoxContainer:
+	var hb := HBoxContainer.new()
+	hb.add_theme_constant_override("separation", 0)
+	hb.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	var parts := [[label_text, Color("555555")]]
+	if value != "":
+		parts.append([value, color])
+	for i in parts.size():
+		var p := PanelContainer.new()
+		var sb := StyleBoxFlat.new()
+		sb.bg_color = parts[i][1]
+		sb.content_margin_left = 7
+		sb.content_margin_right = 7
+		sb.content_margin_top = 2
+		sb.content_margin_bottom = 2
+		var r := 4
+		sb.corner_radius_top_left = r if i == 0 else 0
+		sb.corner_radius_bottom_left = r if i == 0 else 0
+		sb.corner_radius_top_right = r if i == parts.size() - 1 else 0
+		sb.corner_radius_bottom_right = r if i == parts.size() - 1 else 0
+		p.add_theme_stylebox_override("panel", sb)
+		var l := label(str(parts[i][0]), size, Color.WHITE, i == 1)
+		l.add_theme_color_override("font_shadow_color", Color(0, 0, 0, 0.35))
+		l.add_theme_constant_override("shadow_offset_y", 1)
+		p.add_child(l)
+		hb.add_child(p)
+	return hb
+
+
+# A wrapping row of badges from [[label, value, "hex colour"], …].
+static func badges(rows: Array, size: int = 13) -> HFlowContainer:
+	var fl := HFlowContainer.new()
+	fl.add_theme_constant_override("h_separation", 8)
+	fl.add_theme_constant_override("v_separation", 8)
+	for r in rows:
+		fl.add_child(badge(str(r[0]), str(r[1]), Color.html(str(r[2])), size))
+	return fl
 
 
 static func text_edit(text: String, placeholder: String = "", min_h: float = 90.0) -> TextEdit:

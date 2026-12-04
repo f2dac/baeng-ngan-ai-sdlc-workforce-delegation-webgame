@@ -3,6 +3,7 @@ extends Control
 
 const UI = preload("res://scripts/ui.gd")
 const ModelPicker = preload("res://scripts/model_picker.gd")
+const StackInfo = preload("res://scripts/stack_info.gd")
 
 const FALLBACK_PROVIDERS := [
 	{"id": "lmstudio", "name": "LM Studio", "base": "http://localhost:1234/v1", "key": "none"},
@@ -515,13 +516,30 @@ func _about_tab() -> void:
 	_title(Loc.t("tab_about"))
 	var r: Dictionary = await Bridge.call_api("app.info")
 	var ver := str(ProjectSettings.get_setting("application/config/version", ""))
-	var s := "แบ่งงาน · Baeng Ngan v%s\n" % ver
-	if r.get("ok", false):
-		s += "Electron %s · data: %s\n" % [r["data"]["electron"], r["data"]["userData"]]
-	s += "\n" + Loc.t("about_text")
-	s += "\n\nGodot Engine (MIT) · Electron (MIT) · Kanit & Noto fonts (SIL OFL 1.1) · flag-icons (MIT) · mammoth (BSD-2) · JSZip (MIT) · unpdf/pdf.js (Apache-2.0)"
+	if not is_instance_valid(_content):
+		return
+	# version + where it runs (desktop: Electron version and the data folder; web: Cloudflare Workers)
+	var info: Dictionary = r.get("data", {}) if r.get("ok", false) and r.get("data") is Dictionary else {}
+	var plat := [["แบ่งงาน · Baeng Ngan", "v" + ver, "1E9E55"]]
+	if info.get("web", false):
+		plat.append(["Platform", "Web · Cloudflare Workers", "F38020"])
+	elif info.get("electron") != null:
+		plat.append(["Platform", "Desktop · Electron " + str(info["electron"]), "47848F"])
+	else:
+		plat.append(["Platform", "Godot " + Engine.get_version_info()["string"], "478CBF"])
+	_content.add_child(UI.badges(plat, 15))
+	if info.get("userData") != null:
+		_content.add_child(UI.label(Loc.t("about_data", [str(info["userData"])]), 13, UI.DIM, false, true))
+	_content.add_child(UI.spacer(6))
+	_content.add_child(UI.label(Loc.t("about_text"), 16, UI.WHITE, false, true))
+	_content.add_child(UI.spacer(6))
+	_content.add_child(UI.label(Loc.t("about_stack"), 16, UI.CYAN, true))
+	_content.add_child(UI.badges(StackInfo.STACK))
+	_content.add_child(UI.spacer(4))
+	_content.add_child(UI.label(Loc.t("about_licenses"), 16, UI.CYAN, true))
+	_content.add_child(UI.badges(StackInfo.LICENSES))
+	_content.add_child(UI.spacer(6))
 	if is_instance_valid(_content):
-		_content.add_child(UI.label(s, 16, UI.WHITE, false, true))
 		var cr := UI.button(Loc.t("credits"), 18, UI.PINK)
 		cr.pressed.connect(func(): Game.goto(Game.SCENE_CREDITS))
 		_content.add_child(UI.row([cr]))

@@ -311,5 +311,8 @@
  "theme_matrix": "Matrix Hacker",
  "theme_light": "Light Universe",
  "theme_dark": "Dark Universe",
- "theme_hint": "Temas de universo: un campo de 50 000 estrellas en 3D que titilan y forman cúmulos. Haz clic para un agujero blanco (Light) o un agujero negro (Dark)."
+ "theme_hint": "Temas de universo: un campo de 50 000 estrellas en 3D que titilan y forman cúmulos. Haz clic para un agujero blanco (Light) o un agujero negro (Dark).",
+ "about_stack": "Hecho con",
+ "about_licenses": "Licencias de código abierto",
+ "about_data": "Carpeta de datos: %s"
 }

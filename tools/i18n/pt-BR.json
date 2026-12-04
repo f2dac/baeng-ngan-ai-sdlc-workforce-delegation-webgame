@@ -311,5 +311,8 @@
  "theme_matrix": "Matrix Hacker",
  "theme_light": "Light Universe",
  "theme_dark": "Dark Universe",
- "theme_hint": "Temas de universo: um céu 3D com 50.000 estrelas cintilantes em aglomerados. Clique em qualquer lugar para um buraco branco (Light) ou um buraco negro (Dark)."
+ "theme_hint": "Temas de universo: um céu 3D com 50.000 estrelas cintilantes em aglomerados. Clique em qualquer lugar para um buraco branco (Light) ou um buraco negro (Dark).",
+ "about_stack": "Feito com",
+ "about_licenses": "Licenças de código aberto",
+ "about_data": "Pasta de dados: %s"
 }

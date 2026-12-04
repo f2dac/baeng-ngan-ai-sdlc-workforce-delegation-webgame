@@ -311,5 +311,8 @@
  "theme_matrix": "Matrix Hacker",
  "theme_light": "Light Universe",
  "theme_dark": "Dark Universe",
- "theme_hint": "Mga temang universe: 3D na kalangitan na may 50,000 kumikislap na bituin at mga kumpol. Mag-click para sa white hole (Light) o black hole (Dark)."
+ "theme_hint": "Mga temang universe: 3D na kalangitan na may 50,000 kumikislap na bituin at mga kumpol. Mag-click para sa white hole (Light) o black hole (Dark).",
+ "about_stack": "Ginawa gamit ang",
+ "about_licenses": "Mga open-source na lisensya",
+ "about_data": "Folder ng data: %s"
 }
